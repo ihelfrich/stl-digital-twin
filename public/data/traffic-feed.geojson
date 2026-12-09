@@ -1,11 +1,66 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "updatedAt": "2026-12-08T16:27:17.813Z",
+    "updatedAt": "2026-12-09T02:02:38.710Z",
     "source": "MoDOT TravelerInformation ArcGIS REST",
     "featureCount": 70
   },
   "features": [
+    {
+      "type": "Feature",
+      "id": 270529760,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.23600722299994,
+          38.616154434000066
+        ]
+      },
+      "properties": {
+        "ESTIMATED_HOUR_DURATION": 0.5,
+        "LAST_CHANGED_USER": "WILLIKA",
+        "COUNTY_NAME": "ST. LOUIS CITY",
+        "DISTRICT_NO": 5,
+        "TRAVELWAY_ID": 9,
+        "DESIGNATION": "IS",
+        "TRAVELWAY_NAME": "44",
+        "DIRECTION": "E",
+        "DATA_ID": 1044853,
+        "STATIC_DTL_ID": 331708,
+        "TRANSACTION_ID": 69450705,
+        "ACTIVATION_DATE": 1796781522000,
+        "DEACTIVATION_DATE": null,
+        "OFFSET": null,
+        "ROUTE": "IS 44 E",
+        "DISTRICT_ABBR": "SL",
+        "BEGIN_LOG": 288.195007,
+        "END_LOG": 288.695007,
+        "PRIMARY_IND": "Y",
+        "ENTIRE_IND": "Y",
+        "ORPHANS_IND": null,
+        "OPPOSING_DATA_ID": null,
+        "STATUS_CODE": "ACTIVE",
+        "STATUS_DATE": 1796781522000,
+        "START_DATE": 1796781240000,
+        "END_DATE": null,
+        "RIVER_NAME": null,
+        "DEPTH": 0,
+        "TYPE_CODE": "POLICE EMERGENCY",
+        "LEVEL_OF_IMPACT_CODE": "EXPECT DELAYS",
+        "EXT_COMMENT": "EMERGENCY VEHICLES I-44 EB PAST GRAND BLVD RIGHT LANE CLOSED EST. CLEARANCE TIME: 8:24 PM (-90233542,38615393)",
+        "ATMS_ID": 906452,
+        "ATMS_SOURCE": "29002",
+        "LAST_CHANGED_DATE": 1796781522000,
+        "LOC_LAST_CHANGED_USER": "WILLIKA",
+        "LOC_LAST_CHANGED_DATE": 1796781523000,
+        "BEGIN_DESCRIPTION": ".052 mile(s) before PED GRAND BLVD OVERPASS S",
+        "END_DESCRIPTION": ".052 mile(s) after CST COMPTON AVE S",
+        "OBJECT_ID": 270529760,
+        "layerId": 24,
+        "layerName": "Incident High Point",
+        "severity": "high"
+      }
+    },
     {
       "type": "Feature",
       "id": 270495676,
@@ -221,61 +276,6 @@
         "BEGIN_DESCRIPTION": ".033 mile(s) before RT U S",
         "END_DESCRIPTION": ".026 mile(s) after RT U S",
         "OBJECT_ID": 270495421,
-        "layerId": 24,
-        "layerName": "Incident High Point",
-        "severity": "high"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 270498147,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.20308894199997,
-          38.76665507400003
-        ]
-      },
-      "properties": {
-        "ESTIMATED_HOUR_DURATION": 96,
-        "LAST_CHANGED_USER": "silerc1",
-        "COUNTY_NAME": "ST. LOUIS",
-        "DISTRICT_NO": 5,
-        "TRAVELWAY_ID": 104154,
-        "DESIGNATION": "RP",
-        "TRAVELWAY_NAME": "IS270E TO LILAC AVE",
-        "DIRECTION": "E",
-        "DATA_ID": 1044515,
-        "STATIC_DTL_ID": 331569,
-        "TRANSACTION_ID": 69440361,
-        "ACTIVATION_DATE": 1796651335000,
-        "DEACTIVATION_DATE": null,
-        "OFFSET": null,
-        "ROUTE": "RP IS270E TO LILAC AVE E",
-        "DISTRICT_ABBR": "SL",
-        "BEGIN_LOG": 0.200000003,
-        "END_LOG": 0.208000004,
-        "PRIMARY_IND": "Y",
-        "ENTIRE_IND": "Y",
-        "ORPHANS_IND": null,
-        "OPPOSING_DATA_ID": null,
-        "STATUS_CODE": "ACTIVE",
-        "STATUS_DATE": 1796651335000,
-        "START_DATE": 1796651220000,
-        "END_DATE": null,
-        "RIVER_NAME": null,
-        "DEPTH": null,
-        "TYPE_CODE": "SIGNAL ISSUE",
-        "LEVEL_OF_IMPACT_CODE": "EXPECT DELAYS",
-        "EXT_COMMENT": "SIGNAL ON RED FLASH, BE PREPARED TO STOP",
-        "ATMS_ID": null,
-        "ATMS_SOURCE": null,
-        "LAST_CHANGED_DATE": 1796651335000,
-        "LOC_LAST_CHANGED_USER": "silerc1",
-        "LOC_LAST_CHANGED_DATE": 1796651335000,
-        "BEGIN_DESCRIPTION": ".008 mile(s) before CRD LILAC AVE S",
-        "END_DESCRIPTION": "CRD LILAC AVE S",
-        "OBJECT_ID": 270498147,
         "layerId": 24,
         "layerName": "Incident High Point",
         "severity": "high"
@@ -2165,6 +2165,91 @@
     },
     {
       "type": "Feature",
+      "id": 270529760,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -90.24057497499996,
+            38.61665510700004
+          ],
+          [
+            -90.23962124099995,
+            38.61656689700004
+          ],
+          [
+            -90.23939719399999,
+            38.61654517000005
+          ],
+          [
+            -90.23686884599994,
+            38.61631557100003
+          ],
+          [
+            -90.23564603299997,
+            38.61608688300004
+          ],
+          [
+            -90.23485807599997,
+            38.61588245100006
+          ],
+          [
+            -90.23262483299999,
+            38.61508719700004
+          ],
+          [
+            -90.23175150799995,
+            38.61477048900008
+          ]
+        ]
+      },
+      "properties": {
+        "DATA_ID": 1044853,
+        "STATIC_DTL_ID": 331708,
+        "TRANSACTION_ID": 69450705,
+        "ACTIVATION_DATE": 1796781522000,
+        "DEACTIVATION_DATE": null,
+        "TRAVELWAY_ID": 9,
+        "TRAVELWAY_NAME": "44",
+        "DESIGNATION": "IS",
+        "DIRECTION": "E",
+        "OFFSET": null,
+        "ROUTE": "IS 44 E",
+        "COUNTY_NAME": "ST. LOUIS CITY",
+        "DISTRICT_NO": 5,
+        "DISTRICT_ABBR": "SL",
+        "BEGIN_LOG": 288.195007,
+        "END_LOG": 288.695007,
+        "PRIMARY_IND": "Y",
+        "ENTIRE_IND": "Y",
+        "ORPHANS_IND": null,
+        "OPPOSING_DATA_ID": null,
+        "STATUS_CODE": "ACTIVE",
+        "STATUS_DATE": 1796781522000,
+        "START_DATE": 1796781240000,
+        "END_DATE": null,
+        "ESTIMATED_HOUR_DURATION": 0.5,
+        "RIVER_NAME": null,
+        "DEPTH": 0,
+        "TYPE_CODE": "POLICE EMERGENCY",
+        "LEVEL_OF_IMPACT_CODE": "EXPECT DELAYS",
+        "EXT_COMMENT": "EMERGENCY VEHICLES I-44 EB PAST GRAND BLVD RIGHT LANE CLOSED EST. CLEARANCE TIME: 8:24 PM (-90233542,38615393)",
+        "ATMS_ID": 906452,
+        "ATMS_SOURCE": "29002",
+        "LAST_CHANGED_USER": "WILLIKA",
+        "LAST_CHANGED_DATE": 1796781522000,
+        "LOC_LAST_CHANGED_USER": "WILLIKA",
+        "LOC_LAST_CHANGED_DATE": 1796781523000,
+        "BEGIN_DESCRIPTION": ".052 mile(s) before PED GRAND BLVD OVERPASS S",
+        "END_DESCRIPTION": ".052 mile(s) after CST COMPTON AVE S",
+        "OBJECT_ID": 270529760,
+        "layerId": 31,
+        "layerName": "Incident High Line",
+        "severity": "high"
+      }
+    },
+    {
+      "type": "Feature",
       "id": 270495676,
       "geometry": {
         "type": "LineString",
@@ -2426,67 +2511,6 @@
         "BEGIN_DESCRIPTION": ".033 mile(s) before RT U S",
         "END_DESCRIPTION": ".026 mile(s) after RT U S",
         "OBJECT_ID": 270495421,
-        "layerId": 31,
-        "layerName": "Incident High Line",
-        "severity": "high"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 270498147,
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -90.20316062599994,
-            38.76666982100005
-          ],
-          [
-            -90.20301725899998,
-            38.76664032800005
-          ]
-        ]
-      },
-      "properties": {
-        "DATA_ID": 1044515,
-        "STATIC_DTL_ID": 331569,
-        "TRANSACTION_ID": 69440361,
-        "ACTIVATION_DATE": 1796651335000,
-        "DEACTIVATION_DATE": null,
-        "TRAVELWAY_ID": 104154,
-        "TRAVELWAY_NAME": "IS270E TO LILAC AVE",
-        "DESIGNATION": "RP",
-        "DIRECTION": "E",
-        "OFFSET": null,
-        "ROUTE": "RP IS270E TO LILAC AVE E",
-        "COUNTY_NAME": "ST. LOUIS",
-        "DISTRICT_NO": 5,
-        "DISTRICT_ABBR": "SL",
-        "BEGIN_LOG": 0.200000003,
-        "END_LOG": 0.208000004,
-        "PRIMARY_IND": "Y",
-        "ENTIRE_IND": "Y",
-        "ORPHANS_IND": null,
-        "OPPOSING_DATA_ID": null,
-        "STATUS_CODE": "ACTIVE",
-        "STATUS_DATE": 1796651335000,
-        "START_DATE": 1796651220000,
-        "END_DATE": null,
-        "ESTIMATED_HOUR_DURATION": 96,
-        "RIVER_NAME": null,
-        "DEPTH": null,
-        "TYPE_CODE": "SIGNAL ISSUE",
-        "LEVEL_OF_IMPACT_CODE": "EXPECT DELAYS",
-        "EXT_COMMENT": "SIGNAL ON RED FLASH, BE PREPARED TO STOP",
-        "ATMS_ID": null,
-        "ATMS_SOURCE": null,
-        "LAST_CHANGED_USER": "silerc1",
-        "LAST_CHANGED_DATE": 1796651335000,
-        "LOC_LAST_CHANGED_USER": "silerc1",
-        "LOC_LAST_CHANGED_DATE": 1796651335000,
-        "BEGIN_DESCRIPTION": ".008 mile(s) before CRD LILAC AVE S",
-        "END_DESCRIPTION": "CRD LILAC AVE S",
-        "OBJECT_ID": 270498147,
         "layerId": 31,
         "layerName": "Incident High Line",
         "severity": "high"
