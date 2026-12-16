@@ -1,11 +1,66 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "updatedAt": "2026-12-16T03:56:04.269Z",
+    "updatedAt": "2026-12-16T15:11:30.702Z",
     "source": "MoDOT TravelerInformation ArcGIS REST",
-    "featureCount": 58
+    "featureCount": 72
   },
   "features": [
+    {
+      "type": "Feature",
+      "id": 271324160,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.53015595299996,
+          38.76117370600008
+        ]
+      },
+      "properties": {
+        "ESTIMATED_HOUR_DURATION": 1,
+        "LAST_CHANGED_USER": "HOODA1",
+        "COUNTY_NAME": "ST. CHARLES",
+        "DISTRICT_NO": 5,
+        "TRAVELWAY_ID": 6367,
+        "DESIGNATION": "MO",
+        "TRAVELWAY_NAME": "94",
+        "DIRECTION": "W",
+        "DATA_ID": 1046339,
+        "STATIC_DTL_ID": 332201,
+        "TRANSACTION_ID": 69757532,
+        "ACTIVATION_DATE": 1797432211000,
+        "DEACTIVATION_DATE": null,
+        "OFFSET": null,
+        "ROUTE": "MO 94 W",
+        "DISTRICT_ABBR": "SL",
+        "BEGIN_LOG": 27.382,
+        "END_LOG": 27.4020004,
+        "PRIMARY_IND": "Y",
+        "ENTIRE_IND": "Y",
+        "ORPHANS_IND": null,
+        "OPPOSING_DATA_ID": null,
+        "STATUS_CODE": "ACTIVE",
+        "STATUS_DATE": 1797432211000,
+        "START_DATE": 1797431880000,
+        "END_DATE": null,
+        "RIVER_NAME": null,
+        "DEPTH": 0,
+        "TYPE_CODE": "VEHICLE CRASH",
+        "LEVEL_OF_IMPACT_CODE": "EXPECT DELAYS",
+        "EXT_COMMENT": "CRASH MO 94 WB BEFORE PRALLE LN RIGHT LANE CLOSED EST. CLEARANCE TIME: 9:38 AM (-90526400,38764681)",
+        "ATMS_ID": 907314,
+        "ATMS_SOURCE": "29002",
+        "LAST_CHANGED_DATE": 1797432211000,
+        "LOC_LAST_CHANGED_USER": "HOODA1",
+        "LOC_LAST_CHANGED_DATE": 1797432211000,
+        "BEGIN_DESCRIPTION": ".011 mile(s) before CRD PRALLE LN E",
+        "END_DESCRIPTION": ".009 mile(s) after CRD PRALLE LN E",
+        "OBJECT_ID": 271324160,
+        "layerId": 24,
+        "layerName": "Incident High Point",
+        "severity": "high"
+      }
+    },
     {
       "type": "Feature",
       "id": 269803287,
@@ -63,7 +118,337 @@
     },
     {
       "type": "Feature",
-      "id": 58,
+      "id": 271322711,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.30237147399998,
+          38.55894737500006
+        ]
+      },
+      "properties": {
+        "ESTIMATED_HOUR_DURATION": 96,
+        "LAST_CHANGED_USER": "lenarl2",
+        "COUNTY_NAME": "ST. LOUIS",
+        "DISTRICT_NO": 5,
+        "TRAVELWAY_ID": 6370,
+        "DESIGNATION": "MO",
+        "TRAVELWAY_NAME": "30",
+        "DIRECTION": "E",
+        "DATA_ID": 1046269,
+        "STATIC_DTL_ID": 332192,
+        "TRANSACTION_ID": 69757182,
+        "ACTIVATION_DATE": 1797428833000,
+        "DEACTIVATION_DATE": null,
+        "OFFSET": null,
+        "ROUTE": "MO 30 E",
+        "DISTRICT_ABBR": "SL",
+        "BEGIN_LOG": 46.6430016,
+        "END_LOG": 46.6459999,
+        "PRIMARY_IND": "Y",
+        "ENTIRE_IND": "Y",
+        "ORPHANS_IND": null,
+        "OPPOSING_DATA_ID": 1046270,
+        "STATUS_CODE": "ACTIVE",
+        "STATUS_DATE": 1797428833000,
+        "START_DATE": 1797428760000,
+        "END_DATE": null,
+        "RIVER_NAME": null,
+        "DEPTH": null,
+        "TYPE_CODE": "SIGNAL ISSUE",
+        "LEVEL_OF_IMPACT_CODE": "POSSIBLE DELAYS",
+        "EXT_COMMENT": "SIGNALS ON RED FLASH AT MO 30 AT HEEGE AVE BE PREPARED TO STOP",
+        "ATMS_ID": null,
+        "ATMS_SOURCE": null,
+        "LAST_CHANGED_DATE": 1797428833000,
+        "LOC_LAST_CHANGED_USER": "lenarl2",
+        "LOC_LAST_CHANGED_DATE": 1797428833000,
+        "BEGIN_DESCRIPTION": ".002 mile(s) before CRD HEEGE RD E",
+        "END_DESCRIPTION": ".001 mile(s) after CRD HEEGE RD E",
+        "OBJECT_ID": 271322711,
+        "layerId": 25,
+        "layerName": "Incident Medium Point",
+        "severity": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 271322970,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26016435699995,
+          38.68010613700005
+        ]
+      },
+      "properties": {
+        "ESTIMATED_HOUR_DURATION": 96,
+        "LAST_CHANGED_USER": "lenarl2",
+        "COUNTY_NAME": "ST. LOUIS CITY",
+        "DISTRICT_NO": 5,
+        "TRAVELWAY_ID": 6378,
+        "DESIGNATION": "MO",
+        "TRAVELWAY_NAME": "115",
+        "DIRECTION": "S",
+        "DATA_ID": 1046273,
+        "STATIC_DTL_ID": 332196,
+        "TRANSACTION_ID": 69757246,
+        "ACTIVATION_DATE": 1797429375000,
+        "DEACTIVATION_DATE": null,
+        "OFFSET": null,
+        "ROUTE": "MO 115 S",
+        "DISTRICT_ABBR": "SL",
+        "BEGIN_LOG": 6.34100008,
+        "END_LOG": 6.34600019,
+        "PRIMARY_IND": "Y",
+        "ENTIRE_IND": "Y",
+        "ORPHANS_IND": null,
+        "OPPOSING_DATA_ID": 1046274,
+        "STATUS_CODE": "ACTIVE",
+        "STATUS_DATE": 1797429375000,
+        "START_DATE": 1797429300000,
+        "END_DATE": null,
+        "RIVER_NAME": null,
+        "DEPTH": null,
+        "TYPE_CODE": "SIGNAL ISSUE",
+        "LEVEL_OF_IMPACT_CODE": "POSSIBLE DELAYS",
+        "EXT_COMMENT": "SIGNALS ON RED FLASH MO 115 AT SCHNUCKS PLAZA BE PREPARED TO STOP",
+        "ATMS_ID": null,
+        "ATMS_SOURCE": null,
+        "LAST_CHANGED_DATE": 1797429375000,
+        "LOC_LAST_CHANGED_USER": "lenarl2",
+        "LOC_LAST_CHANGED_DATE": 1797429375000,
+        "BEGIN_DESCRIPTION": ".003 mile(s) before PVT SCHNUCKS PLAZA S",
+        "END_DESCRIPTION": ".002 mile(s) after PVT SCHNUCKS PLAZA S",
+        "OBJECT_ID": 271322970,
+        "layerId": 25,
+        "layerName": "Incident Medium Point",
+        "severity": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 271322714,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.30237147599996,
+          38.55894737400007
+        ]
+      },
+      "properties": {
+        "ESTIMATED_HOUR_DURATION": 96,
+        "LAST_CHANGED_USER": "lenarl2",
+        "COUNTY_NAME": "ST. LOUIS",
+        "DISTRICT_NO": 5,
+        "TRAVELWAY_ID": 6371,
+        "DESIGNATION": "MO",
+        "TRAVELWAY_NAME": "30",
+        "DIRECTION": "W",
+        "DATA_ID": 1046270,
+        "STATIC_DTL_ID": 332193,
+        "TRANSACTION_ID": 69757182,
+        "ACTIVATION_DATE": 1797428834000,
+        "DEACTIVATION_DATE": null,
+        "OFFSET": null,
+        "ROUTE": "MO 30 W",
+        "DISTRICT_ABBR": "SL",
+        "BEGIN_LOG": 6.38399982,
+        "END_LOG": 6.38700008,
+        "PRIMARY_IND": "Y",
+        "ENTIRE_IND": "Y",
+        "ORPHANS_IND": null,
+        "OPPOSING_DATA_ID": 1046269,
+        "STATUS_CODE": "ACTIVE",
+        "STATUS_DATE": 1797428834000,
+        "START_DATE": 1797428760000,
+        "END_DATE": null,
+        "RIVER_NAME": null,
+        "DEPTH": null,
+        "TYPE_CODE": "SIGNAL ISSUE",
+        "LEVEL_OF_IMPACT_CODE": "POSSIBLE DELAYS",
+        "EXT_COMMENT": "SIGNALS ON RED FLASH AT MO 30 AT HEEGE AVE BE PREPARED TO STOP",
+        "ATMS_ID": null,
+        "ATMS_SOURCE": null,
+        "LAST_CHANGED_DATE": 1797428834000,
+        "LOC_LAST_CHANGED_USER": "lenarl2",
+        "LOC_LAST_CHANGED_DATE": 1797428834000,
+        "BEGIN_DESCRIPTION": ".001 mile(s) before CRD HEEGE RD E",
+        "END_DESCRIPTION": ".002 mile(s) after CRD HEEGE RD E",
+        "OBJECT_ID": 271322714,
+        "layerId": 25,
+        "layerName": "Incident Medium Point",
+        "severity": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 271322973,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.26016435699995,
+          38.68010613700005
+        ]
+      },
+      "properties": {
+        "ESTIMATED_HOUR_DURATION": 96,
+        "LAST_CHANGED_USER": "lenarl2",
+        "COUNTY_NAME": "ST. LOUIS CITY",
+        "DISTRICT_NO": 5,
+        "TRAVELWAY_ID": 6379,
+        "DESIGNATION": "MO",
+        "TRAVELWAY_NAME": "115",
+        "DIRECTION": "N",
+        "DATA_ID": 1046274,
+        "STATIC_DTL_ID": 332197,
+        "TRANSACTION_ID": 69757246,
+        "ACTIVATION_DATE": 1797429375000,
+        "DEACTIVATION_DATE": null,
+        "OFFSET": null,
+        "ROUTE": "MO 115 N",
+        "DISTRICT_ABBR": "SL",
+        "BEGIN_LOG": 3.88800001,
+        "END_LOG": 3.89299989,
+        "PRIMARY_IND": "Y",
+        "ENTIRE_IND": "Y",
+        "ORPHANS_IND": null,
+        "OPPOSING_DATA_ID": 1046273,
+        "STATUS_CODE": "ACTIVE",
+        "STATUS_DATE": 1797429375000,
+        "START_DATE": 1797429300000,
+        "END_DATE": null,
+        "RIVER_NAME": null,
+        "DEPTH": null,
+        "TYPE_CODE": "SIGNAL ISSUE",
+        "LEVEL_OF_IMPACT_CODE": "POSSIBLE DELAYS",
+        "EXT_COMMENT": "SIGNALS ON RED FLASH MO 115 AT SCHNUCKS PLAZA BE PREPARED TO STOP",
+        "ATMS_ID": null,
+        "ATMS_SOURCE": null,
+        "LAST_CHANGED_DATE": 1797429375000,
+        "LOC_LAST_CHANGED_USER": "lenarl2",
+        "LOC_LAST_CHANGED_DATE": 1797429375000,
+        "BEGIN_DESCRIPTION": ".002 mile(s) before PVT SCHNUCKS PLAZA S",
+        "END_DESCRIPTION": ".003 mile(s) after PVT SCHNUCKS PLAZA S",
+        "OBJECT_ID": 271322973,
+        "layerId": 25,
+        "layerName": "Incident Medium Point",
+        "severity": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 271322960,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.25129049099996,
+          38.59142901400003
+        ]
+      },
+      "properties": {
+        "ESTIMATED_HOUR_DURATION": 96,
+        "LAST_CHANGED_USER": "lenarl2",
+        "COUNTY_NAME": "ST. LOUIS CITY",
+        "DISTRICT_NO": 5,
+        "TRAVELWAY_ID": 6370,
+        "DESIGNATION": "MO",
+        "TRAVELWAY_NAME": "30",
+        "DIRECTION": "E",
+        "DATA_ID": 1046271,
+        "STATIC_DTL_ID": 332194,
+        "TRANSACTION_ID": 69757244,
+        "ACTIVATION_DATE": 1797429315000,
+        "DEACTIVATION_DATE": null,
+        "OFFSET": null,
+        "ROUTE": "MO 30 E",
+        "DISTRICT_ABBR": "SL",
+        "BEGIN_LOG": 50.2319984,
+        "END_LOG": 50.2439995,
+        "PRIMARY_IND": "Y",
+        "ENTIRE_IND": "Y",
+        "ORPHANS_IND": null,
+        "OPPOSING_DATA_ID": 1046272,
+        "STATUS_CODE": "ACTIVE",
+        "STATUS_DATE": 1797429315000,
+        "START_DATE": 1797429240000,
+        "END_DATE": null,
+        "RIVER_NAME": null,
+        "DEPTH": null,
+        "TYPE_CODE": "SIGNAL ISSUE",
+        "LEVEL_OF_IMPACT_CODE": "POSSIBLE DELAYS",
+        "EXT_COMMENT": "SIGNALS ON RED FLASH MO 30 AT GUSTINE BE PREPARED TO STOP",
+        "ATMS_ID": null,
+        "ATMS_SOURCE": null,
+        "LAST_CHANGED_DATE": 1797429315000,
+        "LOC_LAST_CHANGED_USER": "lenarl2",
+        "LOC_LAST_CHANGED_DATE": 1797429315000,
+        "BEGIN_DESCRIPTION": "CST GUSTINE AVE S",
+        "END_DESCRIPTION": "CST GUSTINE AVE S",
+        "OBJECT_ID": 271322960,
+        "layerId": 25,
+        "layerName": "Incident Medium Point",
+        "severity": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 271322963,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.25129049399999,
+          38.59142901400003
+        ]
+      },
+      "properties": {
+        "ESTIMATED_HOUR_DURATION": 96,
+        "LAST_CHANGED_USER": "lenarl2",
+        "COUNTY_NAME": "ST. LOUIS CITY",
+        "DISTRICT_NO": 5,
+        "TRAVELWAY_ID": 6371,
+        "DESIGNATION": "MO",
+        "TRAVELWAY_NAME": "30",
+        "DIRECTION": "W",
+        "DATA_ID": 1046272,
+        "STATIC_DTL_ID": 332195,
+        "TRANSACTION_ID": 69757244,
+        "ACTIVATION_DATE": 1797429315000,
+        "DEACTIVATION_DATE": null,
+        "OFFSET": null,
+        "ROUTE": "MO 30 W",
+        "DISTRICT_ABBR": "SL",
+        "BEGIN_LOG": 2.78600001,
+        "END_LOG": 2.7980001,
+        "PRIMARY_IND": "Y",
+        "ENTIRE_IND": "Y",
+        "ORPHANS_IND": null,
+        "OPPOSING_DATA_ID": 1046271,
+        "STATUS_CODE": "ACTIVE",
+        "STATUS_DATE": 1797429315000,
+        "START_DATE": 1797429240000,
+        "END_DATE": null,
+        "RIVER_NAME": null,
+        "DEPTH": null,
+        "TYPE_CODE": "SIGNAL ISSUE",
+        "LEVEL_OF_IMPACT_CODE": "POSSIBLE DELAYS",
+        "EXT_COMMENT": "SIGNALS ON RED FLASH MO 30 AT GUSTINE BE PREPARED TO STOP",
+        "ATMS_ID": null,
+        "ATMS_SOURCE": null,
+        "LAST_CHANGED_DATE": 1797429315000,
+        "LOC_LAST_CHANGED_USER": "lenarl2",
+        "LOC_LAST_CHANGED_DATE": 1797429315000,
+        "BEGIN_DESCRIPTION": "CST GUSTINE AVE S",
+        "END_DESCRIPTION": "CST GUSTINE AVE S",
+        "OBJECT_ID": 271322963,
+        "layerId": 25,
+        "layerName": "Incident Medium Point",
+        "severity": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 35,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -118,7 +503,7 @@
         "LAST_CHANGED_DATE": "12/02/2026",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 561241,
-        "ESRI_OID": 58,
+        "ESRI_OID": 35,
         "layerId": 26,
         "layerName": "Work Zone High Point",
         "severity": "high"
@@ -126,7 +511,7 @@
     },
     {
       "type": "Feature",
-      "id": 59,
+      "id": 36,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -181,7 +566,7 @@
         "LAST_CHANGED_DATE": "12/02/2026",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 561240,
-        "ESRI_OID": 59,
+        "ESRI_OID": 36,
         "layerId": 26,
         "layerName": "Work Zone High Point",
         "severity": "high"
@@ -189,7 +574,7 @@
     },
     {
       "type": "Feature",
-      "id": 130,
+      "id": 62,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -244,7 +629,7 @@
         "LAST_CHANGED_DATE": "12/01/2026",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 561138,
-        "ESRI_OID": 130,
+        "ESRI_OID": 62,
         "layerId": 26,
         "layerName": "Work Zone High Point",
         "severity": "high"
@@ -252,7 +637,7 @@
     },
     {
       "type": "Feature",
-      "id": 131,
+      "id": 63,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -307,7 +692,7 @@
         "LAST_CHANGED_DATE": "12/01/2026",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 561137,
-        "ESRI_OID": 131,
+        "ESRI_OID": 63,
         "layerId": 26,
         "layerName": "Work Zone High Point",
         "severity": "high"
@@ -315,7 +700,7 @@
     },
     {
       "type": "Feature",
-      "id": 41,
+      "id": 84,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -370,7 +755,7 @@
         "LAST_CHANGED_DATE": "03/12/2025",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 529223,
-        "ESRI_OID": 41,
+        "ESRI_OID": 84,
         "layerId": 26,
         "layerName": "Work Zone High Point",
         "severity": "high"
@@ -378,7 +763,7 @@
     },
     {
       "type": "Feature",
-      "id": 42,
+      "id": 85,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -433,7 +818,7 @@
         "LAST_CHANGED_DATE": "03/12/2025",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 529222,
-        "ESRI_OID": 42,
+        "ESRI_OID": 85,
         "layerId": 26,
         "layerName": "Work Zone High Point",
         "severity": "high"
@@ -441,7 +826,7 @@
     },
     {
       "type": "Feature",
-      "id": 40,
+      "id": 97,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -496,7 +881,7 @@
         "LAST_CHANGED_DATE": "11/20/2026",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 546720,
-        "ESRI_OID": 40,
+        "ESRI_OID": 97,
         "layerId": 26,
         "layerName": "Work Zone High Point",
         "severity": "high"
@@ -504,7 +889,7 @@
     },
     {
       "type": "Feature",
-      "id": 30,
+      "id": 98,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -559,7 +944,7 @@
         "LAST_CHANGED_DATE": "11/20/2026",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 546719,
-        "ESRI_OID": 30,
+        "ESRI_OID": 98,
         "layerId": 26,
         "layerName": "Work Zone High Point",
         "severity": "high"
@@ -567,7 +952,7 @@
     },
     {
       "type": "Feature",
-      "id": 24,
+      "id": 101,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -622,7 +1007,7 @@
         "LAST_CHANGED_DATE": "09/04/2025",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 539903,
-        "ESRI_OID": 24,
+        "ESRI_OID": 101,
         "layerId": 26,
         "layerName": "Work Zone High Point",
         "severity": "high"
@@ -630,7 +1015,7 @@
     },
     {
       "type": "Feature",
-      "id": 43,
+      "id": 131,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -685,7 +1070,7 @@
         "LAST_CHANGED_DATE": "03/12/2025",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 529255,
-        "ESRI_OID": 43,
+        "ESRI_OID": 131,
         "layerId": 26,
         "layerName": "Work Zone High Point",
         "severity": "high"
@@ -693,7 +1078,7 @@
     },
     {
       "type": "Feature",
-      "id": 44,
+      "id": 132,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -748,7 +1133,7 @@
         "LAST_CHANGED_DATE": "03/12/2025",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 529254,
-        "ESRI_OID": 44,
+        "ESRI_OID": 132,
         "layerId": 26,
         "layerName": "Work Zone High Point",
         "severity": "high"
@@ -756,7 +1141,7 @@
     },
     {
       "type": "Feature",
-      "id": 14,
+      "id": 84,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -811,7 +1196,7 @@
         "LAST_CHANGED_DATE": "07/21/2026",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 555037,
-        "ESRI_OID": 14,
+        "ESRI_OID": 84,
         "layerId": 27,
         "layerName": "Work Zone Medium Point",
         "severity": "medium"
@@ -819,7 +1204,7 @@
     },
     {
       "type": "Feature",
-      "id": 13,
+      "id": 83,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -874,7 +1259,7 @@
         "LAST_CHANGED_DATE": "07/21/2026",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 555038,
-        "ESRI_OID": 13,
+        "ESRI_OID": 83,
         "layerId": 27,
         "layerName": "Work Zone Medium Point",
         "severity": "medium"
@@ -882,7 +1267,7 @@
     },
     {
       "type": "Feature",
-      "id": 101,
+      "id": 11,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -937,7 +1322,7 @@
         "LAST_CHANGED_DATE": "09/17/2026",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 558198,
-        "ESRI_OID": 101,
+        "ESRI_OID": 11,
         "layerId": 27,
         "layerName": "Work Zone Medium Point",
         "severity": "medium"
@@ -945,7 +1330,7 @@
     },
     {
       "type": "Feature",
-      "id": 96,
+      "id": 10,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -1000,7 +1385,7 @@
         "LAST_CHANGED_DATE": "09/17/2026",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 558199,
-        "ESRI_OID": 96,
+        "ESRI_OID": 10,
         "layerId": 27,
         "layerName": "Work Zone Medium Point",
         "severity": "medium"
@@ -1008,7 +1393,7 @@
     },
     {
       "type": "Feature",
-      "id": 21,
+      "id": 6,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -1063,7 +1448,7 @@
         "LAST_CHANGED_DATE": "07/29/2026",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 551686,
-        "ESRI_OID": 21,
+        "ESRI_OID": 6,
         "layerId": 27,
         "layerName": "Work Zone Medium Point",
         "severity": "medium"
@@ -1071,7 +1456,7 @@
     },
     {
       "type": "Feature",
-      "id": 83,
+      "id": 53,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -1126,7 +1511,7 @@
         "LAST_CHANGED_DATE": "12/09/2026",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 561765,
-        "ESRI_OID": 83,
+        "ESRI_OID": 53,
         "layerId": 27,
         "layerName": "Work Zone Medium Point",
         "severity": "medium"
@@ -1134,7 +1519,7 @@
     },
     {
       "type": "Feature",
-      "id": 71,
+      "id": 38,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -1189,7 +1574,7 @@
         "LAST_CHANGED_DATE": "11/30/2026",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 561371,
-        "ESRI_OID": 71,
+        "ESRI_OID": 38,
         "layerId": 27,
         "layerName": "Work Zone Medium Point",
         "severity": "medium"
@@ -1197,7 +1582,7 @@
     },
     {
       "type": "Feature",
-      "id": 40,
+      "id": 72,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -1252,7 +1637,7 @@
         "LAST_CHANGED_DATE": "09/04/2026",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 539271,
-        "ESRI_OID": 40,
+        "ESRI_OID": 72,
         "layerId": 27,
         "layerName": "Work Zone Medium Point",
         "severity": "medium"
@@ -1260,7 +1645,7 @@
     },
     {
       "type": "Feature",
-      "id": 50,
+      "id": 20,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -1315,7 +1700,7 @@
         "LAST_CHANGED_DATE": "12/09/2026",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 558952,
-        "ESRI_OID": 50,
+        "ESRI_OID": 20,
         "layerId": 27,
         "layerName": "Work Zone Medium Point",
         "severity": "medium"
@@ -1323,7 +1708,7 @@
     },
     {
       "type": "Feature",
-      "id": 37,
+      "id": 57,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -1378,7 +1763,7 @@
         "LAST_CHANGED_DATE": "12/09/2026",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 551699,
-        "ESRI_OID": 37,
+        "ESRI_OID": 57,
         "layerId": 27,
         "layerName": "Work Zone Medium Point",
         "severity": "medium"
@@ -1386,7 +1771,7 @@
     },
     {
       "type": "Feature",
-      "id": 36,
+      "id": 37,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -1441,7 +1826,7 @@
         "LAST_CHANGED_DATE": "11/25/2026",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 547275,
-        "ESRI_OID": 36,
+        "ESRI_OID": 37,
         "layerId": 27,
         "layerName": "Work Zone Medium Point",
         "severity": "medium"
@@ -1449,7 +1834,7 @@
     },
     {
       "type": "Feature",
-      "id": 45,
+      "id": 26,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -1504,7 +1889,7 @@
         "LAST_CHANGED_DATE": "11/23/2026",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 549222,
-        "ESRI_OID": 45,
+        "ESRI_OID": 26,
         "layerId": 27,
         "layerName": "Work Zone Medium Point",
         "severity": "medium"
@@ -1512,7 +1897,7 @@
     },
     {
       "type": "Feature",
-      "id": 27,
+      "id": 74,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -1567,7 +1952,7 @@
         "LAST_CHANGED_DATE": "03/18/2026",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 547884,
-        "ESRI_OID": 27,
+        "ESRI_OID": 74,
         "layerId": 27,
         "layerName": "Work Zone Medium Point",
         "severity": "medium"
@@ -1575,7 +1960,7 @@
     },
     {
       "type": "Feature",
-      "id": 18,
+      "id": 32,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -1630,7 +2015,7 @@
         "LAST_CHANGED_DATE": "11/20/2026",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 561094,
-        "ESRI_OID": 18,
+        "ESRI_OID": 32,
         "layerId": 27,
         "layerName": "Work Zone Medium Point",
         "severity": "medium"
@@ -1638,7 +2023,7 @@
     },
     {
       "type": "Feature",
-      "id": 22,
+      "id": 73,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -1693,7 +2078,7 @@
         "LAST_CHANGED_DATE": "03/18/2026",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 547883,
-        "ESRI_OID": 22,
+        "ESRI_OID": 73,
         "layerId": 27,
         "layerName": "Work Zone Medium Point",
         "severity": "medium"
@@ -1701,7 +2086,7 @@
     },
     {
       "type": "Feature",
-      "id": 41,
+      "id": 97,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -1756,7 +2141,7 @@
         "LAST_CHANGED_DATE": "12/11/2026",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 561853,
-        "ESRI_OID": 41,
+        "ESRI_OID": 97,
         "layerId": 27,
         "layerName": "Work Zone Medium Point",
         "severity": "medium"
@@ -1764,7 +2149,7 @@
     },
     {
       "type": "Feature",
-      "id": 104,
+      "id": 89,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -1819,10 +2204,75 @@
         "LAST_CHANGED_DATE": "11/17/2026",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 550719,
-        "ESRI_OID": 104,
+        "ESRI_OID": 89,
         "layerId": 27,
         "layerName": "Work Zone Medium Point",
         "severity": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 271324160,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -90.53000580299994,
+            38.76125835800008
+          ],
+          [
+            -90.53017096799994,
+            38.76116524100007
+          ],
+          [
+            -90.53031176299999,
+            38.76109534600005
+          ]
+        ]
+      },
+      "properties": {
+        "DATA_ID": 1046339,
+        "STATIC_DTL_ID": 332201,
+        "TRANSACTION_ID": 69757532,
+        "ACTIVATION_DATE": 1797432211000,
+        "DEACTIVATION_DATE": null,
+        "TRAVELWAY_ID": 6367,
+        "TRAVELWAY_NAME": "94",
+        "DESIGNATION": "MO",
+        "DIRECTION": "W",
+        "OFFSET": null,
+        "ROUTE": "MO 94 W",
+        "COUNTY_NAME": "ST. CHARLES",
+        "DISTRICT_NO": 5,
+        "DISTRICT_ABBR": "SL",
+        "BEGIN_LOG": 27.382,
+        "END_LOG": 27.4020004,
+        "PRIMARY_IND": "Y",
+        "ENTIRE_IND": "Y",
+        "ORPHANS_IND": null,
+        "OPPOSING_DATA_ID": null,
+        "STATUS_CODE": "ACTIVE",
+        "STATUS_DATE": 1797432211000,
+        "START_DATE": 1797431880000,
+        "END_DATE": null,
+        "ESTIMATED_HOUR_DURATION": 1,
+        "RIVER_NAME": null,
+        "DEPTH": 0,
+        "TYPE_CODE": "VEHICLE CRASH",
+        "LEVEL_OF_IMPACT_CODE": "EXPECT DELAYS",
+        "EXT_COMMENT": "CRASH MO 94 WB BEFORE PRALLE LN RIGHT LANE CLOSED EST. CLEARANCE TIME: 9:38 AM (-90526400,38764681)",
+        "ATMS_ID": 907314,
+        "ATMS_SOURCE": "29002",
+        "LAST_CHANGED_USER": "HOODA1",
+        "LAST_CHANGED_DATE": 1797432211000,
+        "LOC_LAST_CHANGED_USER": "HOODA1",
+        "LOC_LAST_CHANGED_DATE": 1797432211000,
+        "BEGIN_DESCRIPTION": ".011 mile(s) before CRD PRALLE LN E",
+        "END_DESCRIPTION": ".009 mile(s) after CRD PRALLE LN E",
+        "OBJECT_ID": 271324160,
+        "layerId": 31,
+        "layerName": "Incident High Line",
+        "severity": "high"
       }
     },
     {
@@ -1888,7 +2338,389 @@
     },
     {
       "type": "Feature",
-      "id": 39,
+      "id": 271322711,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -90.30239467899997,
+            38.55893556900003
+          ],
+          [
+            -90.30236374499998,
+            38.558951308000076
+          ],
+          [
+            -90.30234917599995,
+            38.558960168000056
+          ]
+        ]
+      },
+      "properties": {
+        "DATA_ID": 1046269,
+        "STATIC_DTL_ID": 332192,
+        "TRANSACTION_ID": 69757182,
+        "ACTIVATION_DATE": 1797428833000,
+        "DEACTIVATION_DATE": null,
+        "TRAVELWAY_ID": 6370,
+        "TRAVELWAY_NAME": "30",
+        "DESIGNATION": "MO",
+        "DIRECTION": "E",
+        "OFFSET": null,
+        "ROUTE": "MO 30 E",
+        "COUNTY_NAME": "ST. LOUIS",
+        "DISTRICT_NO": 5,
+        "DISTRICT_ABBR": "SL",
+        "BEGIN_LOG": 46.6430016,
+        "END_LOG": 46.6459999,
+        "PRIMARY_IND": "Y",
+        "ENTIRE_IND": "Y",
+        "ORPHANS_IND": null,
+        "OPPOSING_DATA_ID": 1046270,
+        "STATUS_CODE": "ACTIVE",
+        "STATUS_DATE": 1797428833000,
+        "START_DATE": 1797428760000,
+        "END_DATE": null,
+        "ESTIMATED_HOUR_DURATION": 96,
+        "RIVER_NAME": null,
+        "DEPTH": null,
+        "TYPE_CODE": "SIGNAL ISSUE",
+        "LEVEL_OF_IMPACT_CODE": "POSSIBLE DELAYS",
+        "EXT_COMMENT": "SIGNALS ON RED FLASH AT MO 30 AT HEEGE AVE BE PREPARED TO STOP",
+        "ATMS_ID": null,
+        "ATMS_SOURCE": null,
+        "LAST_CHANGED_USER": "lenarl2",
+        "LAST_CHANGED_DATE": 1797428833000,
+        "LOC_LAST_CHANGED_USER": "lenarl2",
+        "LOC_LAST_CHANGED_DATE": 1797428833000,
+        "BEGIN_DESCRIPTION": ".002 mile(s) before CRD HEEGE RD E",
+        "END_DESCRIPTION": ".001 mile(s) after CRD HEEGE RD E",
+        "OBJECT_ID": 271322711,
+        "layerId": 32,
+        "layerName": "Incident Medium Line",
+        "severity": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 271322970,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -90.26020513099996,
+            38.68012330800008
+          ],
+          [
+            -90.26015620099997,
+            38.680102702000056
+          ],
+          [
+            -90.26012390699998,
+            38.680088785000066
+          ]
+        ]
+      },
+      "properties": {
+        "DATA_ID": 1046273,
+        "STATIC_DTL_ID": 332196,
+        "TRANSACTION_ID": 69757246,
+        "ACTIVATION_DATE": 1797429375000,
+        "DEACTIVATION_DATE": null,
+        "TRAVELWAY_ID": 6378,
+        "TRAVELWAY_NAME": "115",
+        "DESIGNATION": "MO",
+        "DIRECTION": "S",
+        "OFFSET": null,
+        "ROUTE": "MO 115 S",
+        "COUNTY_NAME": "ST. LOUIS CITY",
+        "DISTRICT_NO": 5,
+        "DISTRICT_ABBR": "SL",
+        "BEGIN_LOG": 6.34100008,
+        "END_LOG": 6.34600019,
+        "PRIMARY_IND": "Y",
+        "ENTIRE_IND": "Y",
+        "ORPHANS_IND": null,
+        "OPPOSING_DATA_ID": 1046274,
+        "STATUS_CODE": "ACTIVE",
+        "STATUS_DATE": 1797429375000,
+        "START_DATE": 1797429300000,
+        "END_DATE": null,
+        "ESTIMATED_HOUR_DURATION": 96,
+        "RIVER_NAME": null,
+        "DEPTH": null,
+        "TYPE_CODE": "SIGNAL ISSUE",
+        "LEVEL_OF_IMPACT_CODE": "POSSIBLE DELAYS",
+        "EXT_COMMENT": "SIGNALS ON RED FLASH MO 115 AT SCHNUCKS PLAZA BE PREPARED TO STOP",
+        "ATMS_ID": null,
+        "ATMS_SOURCE": null,
+        "LAST_CHANGED_USER": "lenarl2",
+        "LAST_CHANGED_DATE": 1797429375000,
+        "LOC_LAST_CHANGED_USER": "lenarl2",
+        "LOC_LAST_CHANGED_DATE": 1797429375000,
+        "BEGIN_DESCRIPTION": ".003 mile(s) before PVT SCHNUCKS PLAZA S",
+        "END_DESCRIPTION": ".002 mile(s) after PVT SCHNUCKS PLAZA S",
+        "OBJECT_ID": 271322970,
+        "layerId": 32,
+        "layerName": "Incident Medium Line",
+        "severity": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 271322714,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -90.30234917599995,
+            38.558960168000056
+          ],
+          [
+            -90.30236374499998,
+            38.558951308000076
+          ],
+          [
+            -90.30239467999996,
+            38.55893556900003
+          ]
+        ]
+      },
+      "properties": {
+        "DATA_ID": 1046270,
+        "STATIC_DTL_ID": 332193,
+        "TRANSACTION_ID": 69757182,
+        "ACTIVATION_DATE": 1797428834000,
+        "DEACTIVATION_DATE": null,
+        "TRAVELWAY_ID": 6371,
+        "TRAVELWAY_NAME": "30",
+        "DESIGNATION": "MO",
+        "DIRECTION": "W",
+        "OFFSET": null,
+        "ROUTE": "MO 30 W",
+        "COUNTY_NAME": "ST. LOUIS",
+        "DISTRICT_NO": 5,
+        "DISTRICT_ABBR": "SL",
+        "BEGIN_LOG": 6.38399982,
+        "END_LOG": 6.38700008,
+        "PRIMARY_IND": "Y",
+        "ENTIRE_IND": "Y",
+        "ORPHANS_IND": null,
+        "OPPOSING_DATA_ID": 1046269,
+        "STATUS_CODE": "ACTIVE",
+        "STATUS_DATE": 1797428834000,
+        "START_DATE": 1797428760000,
+        "END_DATE": null,
+        "ESTIMATED_HOUR_DURATION": 96,
+        "RIVER_NAME": null,
+        "DEPTH": null,
+        "TYPE_CODE": "SIGNAL ISSUE",
+        "LEVEL_OF_IMPACT_CODE": "POSSIBLE DELAYS",
+        "EXT_COMMENT": "SIGNALS ON RED FLASH AT MO 30 AT HEEGE AVE BE PREPARED TO STOP",
+        "ATMS_ID": null,
+        "ATMS_SOURCE": null,
+        "LAST_CHANGED_USER": "lenarl2",
+        "LAST_CHANGED_DATE": 1797428834000,
+        "LOC_LAST_CHANGED_USER": "lenarl2",
+        "LOC_LAST_CHANGED_DATE": 1797428834000,
+        "BEGIN_DESCRIPTION": ".001 mile(s) before CRD HEEGE RD E",
+        "END_DESCRIPTION": ".002 mile(s) after CRD HEEGE RD E",
+        "OBJECT_ID": 271322714,
+        "layerId": 32,
+        "layerName": "Incident Medium Line",
+        "severity": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 271322973,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -90.26012390699998,
+            38.680088785000066
+          ],
+          [
+            -90.26015620099997,
+            38.680102702000056
+          ],
+          [
+            -90.26020513099996,
+            38.68012330800008
+          ]
+        ]
+      },
+      "properties": {
+        "DATA_ID": 1046274,
+        "STATIC_DTL_ID": 332197,
+        "TRANSACTION_ID": 69757246,
+        "ACTIVATION_DATE": 1797429375000,
+        "DEACTIVATION_DATE": null,
+        "TRAVELWAY_ID": 6379,
+        "TRAVELWAY_NAME": "115",
+        "DESIGNATION": "MO",
+        "DIRECTION": "N",
+        "OFFSET": null,
+        "ROUTE": "MO 115 N",
+        "COUNTY_NAME": "ST. LOUIS CITY",
+        "DISTRICT_NO": 5,
+        "DISTRICT_ABBR": "SL",
+        "BEGIN_LOG": 3.88800001,
+        "END_LOG": 3.89299989,
+        "PRIMARY_IND": "Y",
+        "ENTIRE_IND": "Y",
+        "ORPHANS_IND": null,
+        "OPPOSING_DATA_ID": 1046273,
+        "STATUS_CODE": "ACTIVE",
+        "STATUS_DATE": 1797429375000,
+        "START_DATE": 1797429300000,
+        "END_DATE": null,
+        "ESTIMATED_HOUR_DURATION": 96,
+        "RIVER_NAME": null,
+        "DEPTH": null,
+        "TYPE_CODE": "SIGNAL ISSUE",
+        "LEVEL_OF_IMPACT_CODE": "POSSIBLE DELAYS",
+        "EXT_COMMENT": "SIGNALS ON RED FLASH MO 115 AT SCHNUCKS PLAZA BE PREPARED TO STOP",
+        "ATMS_ID": null,
+        "ATMS_SOURCE": null,
+        "LAST_CHANGED_USER": "lenarl2",
+        "LAST_CHANGED_DATE": 1797429375000,
+        "LOC_LAST_CHANGED_USER": "lenarl2",
+        "LOC_LAST_CHANGED_DATE": 1797429375000,
+        "BEGIN_DESCRIPTION": ".002 mile(s) before PVT SCHNUCKS PLAZA S",
+        "END_DESCRIPTION": ".003 mile(s) after PVT SCHNUCKS PLAZA S",
+        "OBJECT_ID": 271322973,
+        "layerId": 32,
+        "layerName": "Incident Medium Line",
+        "severity": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 271322960,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -90.25139257299998,
+            38.59140413200004
+          ],
+          [
+            -90.25118841299997,
+            38.591453896000075
+          ]
+        ]
+      },
+      "properties": {
+        "DATA_ID": 1046271,
+        "STATIC_DTL_ID": 332194,
+        "TRANSACTION_ID": 69757244,
+        "ACTIVATION_DATE": 1797429315000,
+        "DEACTIVATION_DATE": null,
+        "TRAVELWAY_ID": 6370,
+        "TRAVELWAY_NAME": "30",
+        "DESIGNATION": "MO",
+        "DIRECTION": "E",
+        "OFFSET": null,
+        "ROUTE": "MO 30 E",
+        "COUNTY_NAME": "ST. LOUIS CITY",
+        "DISTRICT_NO": 5,
+        "DISTRICT_ABBR": "SL",
+        "BEGIN_LOG": 50.2319984,
+        "END_LOG": 50.2439995,
+        "PRIMARY_IND": "Y",
+        "ENTIRE_IND": "Y",
+        "ORPHANS_IND": null,
+        "OPPOSING_DATA_ID": 1046272,
+        "STATUS_CODE": "ACTIVE",
+        "STATUS_DATE": 1797429315000,
+        "START_DATE": 1797429240000,
+        "END_DATE": null,
+        "ESTIMATED_HOUR_DURATION": 96,
+        "RIVER_NAME": null,
+        "DEPTH": null,
+        "TYPE_CODE": "SIGNAL ISSUE",
+        "LEVEL_OF_IMPACT_CODE": "POSSIBLE DELAYS",
+        "EXT_COMMENT": "SIGNALS ON RED FLASH MO 30 AT GUSTINE BE PREPARED TO STOP",
+        "ATMS_ID": null,
+        "ATMS_SOURCE": null,
+        "LAST_CHANGED_USER": "lenarl2",
+        "LAST_CHANGED_DATE": 1797429315000,
+        "LOC_LAST_CHANGED_USER": "lenarl2",
+        "LOC_LAST_CHANGED_DATE": 1797429315000,
+        "BEGIN_DESCRIPTION": "CST GUSTINE AVE S",
+        "END_DESCRIPTION": "CST GUSTINE AVE S",
+        "OBJECT_ID": 271322960,
+        "layerId": 32,
+        "layerName": "Incident Medium Line",
+        "severity": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 271322963,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -90.25118841299997,
+            38.591453896000075
+          ],
+          [
+            -90.25139257299998,
+            38.59140413200004
+          ]
+        ]
+      },
+      "properties": {
+        "DATA_ID": 1046272,
+        "STATIC_DTL_ID": 332195,
+        "TRANSACTION_ID": 69757244,
+        "ACTIVATION_DATE": 1797429315000,
+        "DEACTIVATION_DATE": null,
+        "TRAVELWAY_ID": 6371,
+        "TRAVELWAY_NAME": "30",
+        "DESIGNATION": "MO",
+        "DIRECTION": "W",
+        "OFFSET": null,
+        "ROUTE": "MO 30 W",
+        "COUNTY_NAME": "ST. LOUIS CITY",
+        "DISTRICT_NO": 5,
+        "DISTRICT_ABBR": "SL",
+        "BEGIN_LOG": 2.78600001,
+        "END_LOG": 2.7980001,
+        "PRIMARY_IND": "Y",
+        "ENTIRE_IND": "Y",
+        "ORPHANS_IND": null,
+        "OPPOSING_DATA_ID": 1046271,
+        "STATUS_CODE": "ACTIVE",
+        "STATUS_DATE": 1797429315000,
+        "START_DATE": 1797429240000,
+        "END_DATE": null,
+        "ESTIMATED_HOUR_DURATION": 96,
+        "RIVER_NAME": null,
+        "DEPTH": null,
+        "TYPE_CODE": "SIGNAL ISSUE",
+        "LEVEL_OF_IMPACT_CODE": "POSSIBLE DELAYS",
+        "EXT_COMMENT": "SIGNALS ON RED FLASH MO 30 AT GUSTINE BE PREPARED TO STOP",
+        "ATMS_ID": null,
+        "ATMS_SOURCE": null,
+        "LAST_CHANGED_USER": "lenarl2",
+        "LAST_CHANGED_DATE": 1797429315000,
+        "LOC_LAST_CHANGED_USER": "lenarl2",
+        "LOC_LAST_CHANGED_DATE": 1797429315000,
+        "BEGIN_DESCRIPTION": "CST GUSTINE AVE S",
+        "END_DESCRIPTION": "CST GUSTINE AVE S",
+        "OBJECT_ID": 271322963,
+        "layerId": 32,
+        "layerName": "Incident Medium Line",
+        "severity": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 35,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -1979,7 +2811,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "12/02/2026",
         "OPPOSING_TI_WZ_ID": 561241,
-        "ESRI_OID": 39,
+        "ESRI_OID": 35,
         "layerId": 33,
         "layerName": "Work Zone High Line",
         "severity": "high"
@@ -1987,7 +2819,7 @@
     },
     {
       "type": "Feature",
-      "id": 40,
+      "id": 36,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -2086,7 +2918,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "12/02/2026",
         "OPPOSING_TI_WZ_ID": 561240,
-        "ESRI_OID": 40,
+        "ESRI_OID": 36,
         "layerId": 33,
         "layerName": "Work Zone High Line",
         "severity": "high"
@@ -2094,7 +2926,7 @@
     },
     {
       "type": "Feature",
-      "id": 68,
+      "id": 62,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -2241,7 +3073,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "12/01/2026",
         "OPPOSING_TI_WZ_ID": 561138,
-        "ESRI_OID": 68,
+        "ESRI_OID": 62,
         "layerId": 33,
         "layerName": "Work Zone High Line",
         "severity": "high"
@@ -2249,7 +3081,7 @@
     },
     {
       "type": "Feature",
-      "id": 69,
+      "id": 63,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -2380,7 +3212,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "12/01/2026",
         "OPPOSING_TI_WZ_ID": 561137,
-        "ESRI_OID": 69,
+        "ESRI_OID": 63,
         "layerId": 33,
         "layerName": "Work Zone High Line",
         "severity": "high"
@@ -2388,7 +3220,7 @@
     },
     {
       "type": "Feature",
-      "id": 93,
+      "id": 84,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -2471,7 +3303,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "03/12/2025",
         "OPPOSING_TI_WZ_ID": 529223,
-        "ESRI_OID": 93,
+        "ESRI_OID": 84,
         "layerId": 33,
         "layerName": "Work Zone High Line",
         "severity": "high"
@@ -2479,7 +3311,7 @@
     },
     {
       "type": "Feature",
-      "id": 94,
+      "id": 85,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -2566,7 +3398,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "03/12/2025",
         "OPPOSING_TI_WZ_ID": 529222,
-        "ESRI_OID": 94,
+        "ESRI_OID": 85,
         "layerId": 33,
         "layerName": "Work Zone High Line",
         "severity": "high"
@@ -2574,7 +3406,7 @@
     },
     {
       "type": "Feature",
-      "id": 108,
+      "id": 97,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -2701,7 +3533,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "11/20/2026",
         "OPPOSING_TI_WZ_ID": 546720,
-        "ESRI_OID": 108,
+        "ESRI_OID": 97,
         "layerId": 33,
         "layerName": "Work Zone High Line",
         "severity": "high"
@@ -2709,7 +3541,7 @@
     },
     {
       "type": "Feature",
-      "id": 109,
+      "id": 98,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -2840,7 +3672,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "11/20/2026",
         "OPPOSING_TI_WZ_ID": 546719,
-        "ESRI_OID": 109,
+        "ESRI_OID": 98,
         "layerId": 33,
         "layerName": "Work Zone High Line",
         "severity": "high"
@@ -2848,7 +3680,7 @@
     },
     {
       "type": "Feature",
-      "id": 112,
+      "id": 101,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -3127,7 +3959,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "09/04/2025",
         "OPPOSING_TI_WZ_ID": 539903,
-        "ESRI_OID": 112,
+        "ESRI_OID": 101,
         "layerId": 33,
         "layerName": "Work Zone High Line",
         "severity": "high"
@@ -3135,7 +3967,7 @@
     },
     {
       "type": "Feature",
-      "id": 143,
+      "id": 131,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -3234,7 +4066,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "03/12/2025",
         "OPPOSING_TI_WZ_ID": 529255,
-        "ESRI_OID": 143,
+        "ESRI_OID": 131,
         "layerId": 33,
         "layerName": "Work Zone High Line",
         "severity": "high"
@@ -3242,7 +4074,7 @@
     },
     {
       "type": "Feature",
-      "id": 144,
+      "id": 132,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -3333,7 +4165,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "03/12/2025",
         "OPPOSING_TI_WZ_ID": 529254,
-        "ESRI_OID": 144,
+        "ESRI_OID": 132,
         "layerId": 33,
         "layerName": "Work Zone High Line",
         "severity": "high"
@@ -4191,7 +5023,7 @@
     },
     {
       "type": "Feature",
-      "id": 36,
+      "id": 37,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -4314,7 +5146,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "11/25/2026",
         "OPPOSING_TI_WZ_ID": 547275,
-        "ESRI_OID": 36,
+        "ESRI_OID": 37,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -4322,7 +5154,7 @@
     },
     {
       "type": "Feature",
-      "id": 37,
+      "id": 40,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -4505,7 +5337,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "12/09/2026",
         "OPPOSING_TI_WZ_ID": 551699,
-        "ESRI_OID": 37,
+        "ESRI_OID": 40,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -4513,7 +5345,7 @@
     },
     {
       "type": "Feature",
-      "id": 40,
+      "id": 42,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -4968,7 +5800,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "09/04/2026",
         "OPPOSING_TI_WZ_ID": 539271,
-        "ESRI_OID": 40,
+        "ESRI_OID": 42,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -4976,7 +5808,7 @@
     },
     {
       "type": "Feature",
-      "id": 41,
+      "id": 45,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -5039,7 +5871,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "12/11/2026",
         "OPPOSING_TI_WZ_ID": 561853,
-        "ESRI_OID": 41,
+        "ESRI_OID": 45,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -5047,7 +5879,7 @@
     },
     {
       "type": "Feature",
-      "id": 45,
+      "id": 48,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -5182,7 +6014,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "11/23/2026",
         "OPPOSING_TI_WZ_ID": 549222,
-        "ESRI_OID": 45,
+        "ESRI_OID": 48,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -5190,7 +6022,7 @@
     },
     {
       "type": "Feature",
-      "id": 50,
+      "id": 53,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -5421,7 +6253,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "12/09/2026",
         "OPPOSING_TI_WZ_ID": 558952,
-        "ESRI_OID": 50,
+        "ESRI_OID": 53,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -5429,7 +6261,7 @@
     },
     {
       "type": "Feature",
-      "id": 71,
+      "id": 73,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -5856,7 +6688,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "11/30/2026",
         "OPPOSING_TI_WZ_ID": 561371,
-        "ESRI_OID": 71,
+        "ESRI_OID": 73,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -5864,7 +6696,7 @@
     },
     {
       "type": "Feature",
-      "id": 83,
+      "id": 85,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -5979,7 +6811,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "12/09/2026",
         "OPPOSING_TI_WZ_ID": 561765,
-        "ESRI_OID": 83,
+        "ESRI_OID": 85,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -5987,7 +6819,7 @@
     },
     {
       "type": "Feature",
-      "id": 96,
+      "id": 98,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -6062,7 +6894,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "09/17/2026",
         "OPPOSING_TI_WZ_ID": 558199,
-        "ESRI_OID": 96,
+        "ESRI_OID": 98,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -6070,7 +6902,7 @@
     },
     {
       "type": "Feature",
-      "id": 101,
+      "id": 103,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -6149,7 +6981,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "09/17/2026",
         "OPPOSING_TI_WZ_ID": 558198,
-        "ESRI_OID": 101,
+        "ESRI_OID": 103,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -6157,7 +6989,7 @@
     },
     {
       "type": "Feature",
-      "id": 104,
+      "id": 106,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -6232,7 +7064,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "11/17/2026",
         "OPPOSING_TI_WZ_ID": 550719,
-        "ESRI_OID": 104,
+        "ESRI_OID": 106,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
