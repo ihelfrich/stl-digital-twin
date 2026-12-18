@@ -1,9 +1,9 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "updatedAt": "2026-12-18T08:54:22.007Z",
+    "updatedAt": "2026-12-18T15:38:29.720Z",
     "source": "MoDOT TravelerInformation ArcGIS REST",
-    "featureCount": 54
+    "featureCount": 56
   },
   "features": [
     {
@@ -59,6 +59,61 @@
         "layerId": 24,
         "layerName": "Incident High Point",
         "severity": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 271367999,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.33916441699995,
+          38.74972562500005
+        ]
+      },
+      "properties": {
+        "ESTIMATED_HOUR_DURATION": 96,
+        "LAST_CHANGED_USER": "lenarl2",
+        "COUNTY_NAME": "ST. LOUIS",
+        "DISTRICT_NO": 5,
+        "TRAVELWAY_ID": 104205,
+        "DESIGNATION": "RP",
+        "TRAVELWAY_NAME": "IS170E TO AIRPORT RD",
+        "DIRECTION": "W",
+        "DATA_ID": 1047482,
+        "STATIC_DTL_ID": 332370,
+        "TRANSACTION_ID": 69773908,
+        "ACTIVATION_DATE": 1797606417000,
+        "DEACTIVATION_DATE": null,
+        "OFFSET": null,
+        "ROUTE": "RP IS170E TO AIRPORT RD W",
+        "DISTRICT_ABBR": "SL",
+        "BEGIN_LOG": 0.247999996,
+        "END_LOG": 0.256999999,
+        "PRIMARY_IND": "Y",
+        "ENTIRE_IND": "Y",
+        "ORPHANS_IND": null,
+        "OPPOSING_DATA_ID": null,
+        "STATUS_CODE": "ACTIVE",
+        "STATUS_DATE": 1797606417000,
+        "START_DATE": 1797606360000,
+        "END_DATE": null,
+        "RIVER_NAME": null,
+        "DEPTH": null,
+        "TYPE_CODE": "SIGNAL ISSUE",
+        "LEVEL_OF_IMPACT_CODE": "POSSIBLE DELAYS",
+        "EXT_COMMENT": "SIGNALS DARK SB I-170 TO AIRPORT RD BE PREPARED TO STOP",
+        "ATMS_ID": null,
+        "ATMS_SOURCE": null,
+        "LAST_CHANGED_DATE": 1797606417000,
+        "LOC_LAST_CHANGED_USER": "lenarl2",
+        "LOC_LAST_CHANGED_DATE": 1797606417000,
+        "BEGIN_DESCRIPTION": ".009 mile(s) before CST AIRPORT RD E",
+        "END_DESCRIPTION": "CST AIRPORT RD E",
+        "OBJECT_ID": 271367999,
+        "layerId": 25,
+        "layerName": "Incident Medium Point",
+        "severity": "medium"
       }
     },
     {
@@ -1285,7 +1340,7 @@
         "TW_COUNTY_END_LOG": 0,
         "STATUS_DATE": null,
         "START_DATE": "16-MAR-2026",
-        "END_DATE": "31-DEC-2026",
+        "END_DATE": "01-OCT-2027",
         "START_TIME": "06:00 AM",
         "END_TIME": "03:00 PM",
         "WORK_TYPE": "SIDEWALK/ADA IMPROVEMENTS",
@@ -1312,7 +1367,7 @@
         "PRIMARY_INDICATOR": "Y",
         "ACTIVATION_DATE": "03-MAR-26",
         "DEACTIVATION_DATE": null,
-        "LAST_CHANGED_DATE": "11/25/2026",
+        "LAST_CHANGED_DATE": "12/18/2026",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 547275,
         "ESRI_OID": 35,
@@ -1323,19 +1378,19 @@
     },
     {
       "type": "Feature",
-      "id": 43,
+      "id": 102,
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -90.30431425199998,
-          38.48461768100003
+          -90.30444458799997,
+          38.479550895000045
         ]
       },
       "properties": {
-        "OBJECTID": 270200145,
+        "OBJECTID": 271366662,
         "TI_OSOW_ID": null,
         "TI_WZ_ID": 554883,
-        "LAST_CHANGED_USER": "DIEBOJ1",
+        "LAST_CHANGED_USER": "COLEMP1",
         "COUNTY_NAME": "ST. LOUIS",
         "DISTRICT_NUMBER": 5,
         "TRAVELWAY_ID": 6256,
@@ -1344,7 +1399,7 @@
         "DIRECTION": "S",
         "TW_CONTINUOUS_BEG_LOG": 3.55900002,
         "TW_COUNTY_BEG_LOG": 0,
-        "TW_CONTINUOUS_END_LOG": 5.15999985,
+        "TW_CONTINUOUS_END_LOG": 5.86000013,
         "TW_COUNTY_END_LOG": 0,
         "STATUS_DATE": null,
         "START_DATE": "24-AUG-2026",
@@ -1368,17 +1423,17 @@
         "ROADWAY_TYPE": "TWO-LANE",
         "DIVIDED_UNDIVIDED": "UNDIVIDED",
         "BEG_REF_PT": ".031 mile(s) after RP IS255N TO MO231 N",
-        "END_REF_PT": "PVT COPPERGATE SQUARE DR E",
+        "END_REF_PT": ".002 mile(s) before CRD BLACK FOREST DR E",
         "LEVEL_OF_IMPACT": "POSSIBLE DELAYS",
         "JOB_NUMBER": "6S3632",
         "SPEED_LIMIT": "30",
         "PRIMARY_INDICATOR": "Y",
         "ACTIVATION_DATE": "14-JUL-26",
         "DEACTIVATION_DATE": null,
-        "LAST_CHANGED_DATE": "11/23/2026",
+        "LAST_CHANGED_DATE": "12/18/2026",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 549222,
-        "ESRI_OID": 43,
+        "ESRI_OID": 102,
         "layerId": 27,
         "layerName": "Work Zone Medium Point",
         "severity": "medium"
@@ -1758,6 +1813,67 @@
         "layerId": 31,
         "layerName": "Incident High Line",
         "severity": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 271367999,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -90.33916408499994,
+            38.74979084300003
+          ],
+          [
+            -90.33916474899996,
+            38.74966040800007
+          ]
+        ]
+      },
+      "properties": {
+        "DATA_ID": 1047482,
+        "STATIC_DTL_ID": 332370,
+        "TRANSACTION_ID": 69773908,
+        "ACTIVATION_DATE": 1797606417000,
+        "DEACTIVATION_DATE": null,
+        "TRAVELWAY_ID": 104205,
+        "TRAVELWAY_NAME": "IS170E TO AIRPORT RD",
+        "DESIGNATION": "RP",
+        "DIRECTION": "W",
+        "OFFSET": null,
+        "ROUTE": "RP IS170E TO AIRPORT RD W",
+        "COUNTY_NAME": "ST. LOUIS",
+        "DISTRICT_NO": 5,
+        "DISTRICT_ABBR": "SL",
+        "BEGIN_LOG": 0.247999996,
+        "END_LOG": 0.256999999,
+        "PRIMARY_IND": "Y",
+        "ENTIRE_IND": "Y",
+        "ORPHANS_IND": null,
+        "OPPOSING_DATA_ID": null,
+        "STATUS_CODE": "ACTIVE",
+        "STATUS_DATE": 1797606417000,
+        "START_DATE": 1797606360000,
+        "END_DATE": null,
+        "ESTIMATED_HOUR_DURATION": 96,
+        "RIVER_NAME": null,
+        "DEPTH": null,
+        "TYPE_CODE": "SIGNAL ISSUE",
+        "LEVEL_OF_IMPACT_CODE": "POSSIBLE DELAYS",
+        "EXT_COMMENT": "SIGNALS DARK SB I-170 TO AIRPORT RD BE PREPARED TO STOP",
+        "ATMS_ID": null,
+        "ATMS_SOURCE": null,
+        "LAST_CHANGED_USER": "lenarl2",
+        "LAST_CHANGED_DATE": 1797606417000,
+        "LOC_LAST_CHANGED_USER": "lenarl2",
+        "LOC_LAST_CHANGED_DATE": 1797606417000,
+        "BEGIN_DESCRIPTION": ".009 mile(s) before CST AIRPORT RD E",
+        "END_DESCRIPTION": "CST AIRPORT RD E",
+        "OBJECT_ID": 271367999,
+        "layerId": 32,
+        "layerName": "Incident Medium Line",
+        "severity": "medium"
       }
     },
     {
@@ -3866,7 +3982,7 @@
         "TW_COUNTY_END_LOG": 0,
         "STATUS_DATE": null,
         "START_DATE": "16-MAR-2026",
-        "END_DATE": "31-DEC-2026",
+        "END_DATE": "01-OCT-2027",
         "START_TIME": "06:00 AM",
         "END_TIME": "03:00 PM",
         "WORK_TYPE": "SIDEWALK/ADA IMPROVEMENTS",
@@ -3892,7 +4008,7 @@
         "PRIMARY_INDICATOR": "Y",
         "ACTIVATION_DATE": "03-MAR-26",
         "DEACTIVATION_DATE": null,
-        "LAST_CHANGED_DATE": "11/25/2026",
+        "LAST_CHANGED_DATE": "12/18/2026",
         "OPPOSING_TI_WZ_ID": 547275,
         "ESRI_OID": 35,
         "layerId": 34,
@@ -4627,7 +4743,7 @@
     },
     {
       "type": "Feature",
-      "id": 43,
+      "id": 102,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -4714,14 +4830,54 @@
           [
             -90.30442135199996,
             38.473023545000046
+          ],
+          [
+            -90.30442838799996,
+            38.472641399000054
+          ],
+          [
+            -90.30455457099998,
+            38.47172889900003
+          ],
+          [
+            -90.30494252899996,
+            38.47030277500005
+          ],
+          [
+            -90.30522219199997,
+            38.46931021700004
+          ],
+          [
+            -90.30555943899998,
+            38.46819549400004
+          ],
+          [
+            -90.30579363599998,
+            38.46724903300003
+          ],
+          [
+            -90.30585657199998,
+            38.46686143800008
+          ],
+          [
+            -90.30592343499995,
+            38.46531484500008
+          ],
+          [
+            -90.30597805799994,
+            38.46340354500006
+          ],
+          [
+            -90.30599655599997,
+            38.46298350400008
           ]
         ]
       },
       "properties": {
-        "OBJECTID": 270200145,
+        "OBJECTID": 271366662,
         "TI_OSOW_ID": null,
         "ID": 554883,
-        "LAST_CHANGED_USER": "DIEBOJ1",
+        "LAST_CHANGED_USER": "COLEMP1",
         "COUNTY_NAME": "ST. LOUIS",
         "DISTRICT_NUMBER": 5,
         "TRAVELWAY_ID": 6256,
@@ -4730,7 +4886,7 @@
         "DIRECTION": "S",
         "TW_CONTINUOUS_BEG_LOG": 3.55900002,
         "TW_COUNTY_BEG_LOG": 0,
-        "TW_CONTINUOUS_END_LOG": 5.15999985,
+        "TW_CONTINUOUS_END_LOG": 5.86000013,
         "TW_COUNTY_END_LOG": 0,
         "STATUS_DATE": null,
         "START_DATE": "24-AUG-2026",
@@ -4753,16 +4909,16 @@
         "ROADWAY_TYPE": "TWO-LANE",
         "DIVIDED_UNDIVIDED": "UNDIVIDED",
         "BEG_REF_PT": ".031 mile(s) after RP IS255N TO MO231 N",
-        "END_REF_PT": "PVT COPPERGATE SQUARE DR E",
+        "END_REF_PT": ".002 mile(s) before CRD BLACK FOREST DR E",
         "LEVEL_OF_IMPACT": "POSSIBLE DELAYS",
         "JOB_NUMBER": "6S3632",
         "SPEED_LIMIT": "30",
         "PRIMARY_INDICATOR": "Y",
         "ACTIVATION_DATE": "14-JUL-26",
         "DEACTIVATION_DATE": null,
-        "LAST_CHANGED_DATE": "11/23/2026",
+        "LAST_CHANGED_DATE": "12/18/2026",
         "OPPOSING_TI_WZ_ID": 549222,
-        "ESRI_OID": 43,
+        "ESRI_OID": 102,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
