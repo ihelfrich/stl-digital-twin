@@ -1,66 +1,11 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "updatedAt": "2026-12-17T23:47:21.674Z",
+    "updatedAt": "2026-12-18T02:47:40.609Z",
     "source": "MoDOT TravelerInformation ArcGIS REST",
-    "featureCount": 58
+    "featureCount": 56
   },
   "features": [
-    {
-      "type": "Feature",
-      "id": 271363729,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.55390260899998,
-          38.651646665000044
-        ]
-      },
-      "properties": {
-        "ESTIMATED_HOUR_DURATION": 1,
-        "LAST_CHANGED_USER": "KIMBRS2",
-        "COUNTY_NAME": "ST. LOUIS",
-        "DISTRICT_NO": 5,
-        "TRAVELWAY_ID": 6372,
-        "DESIGNATION": "IS",
-        "TRAVELWAY_NAME": "64",
-        "DIRECTION": "E",
-        "DATA_ID": 1047452,
-        "STATIC_DTL_ID": 332340,
-        "TRANSACTION_ID": 69770871,
-        "ACTIVATION_DATE": 1797549069000,
-        "DEACTIVATION_DATE": null,
-        "OFFSET": null,
-        "ROUTE": "IS 64 E",
-        "DISTRICT_ABBR": "SL",
-        "BEGIN_LOG": 19.8600006,
-        "END_LOG": 20.3600006,
-        "PRIMARY_IND": "Y",
-        "ENTIRE_IND": "Y",
-        "ORPHANS_IND": null,
-        "OPPOSING_DATA_ID": null,
-        "STATUS_CODE": "ACTIVE",
-        "STATUS_DATE": 1797549069000,
-        "START_DATE": 1797548820000,
-        "END_DATE": null,
-        "RIVER_NAME": null,
-        "DEPTH": 0,
-        "TYPE_CODE": "POLICE EMERGENCY",
-        "LEVEL_OF_IMPACT_CODE": "EXPECT DELAYS",
-        "EXT_COMMENT": "EMERGENCY VEHICLES I-64 EB PAST OLIVE BLVD LEFT LANE CLOSED EST. CLEARANCE TIME: 6:07 PM (-90550821,38650729)",
-        "ATMS_ID": 907584,
-        "ATMS_SOURCE": "29002",
-        "LAST_CHANGED_DATE": 1797549069000,
-        "LOC_LAST_CHANGED_USER": "KIMBRS2",
-        "LOC_LAST_CHANGED_DATE": 1797549070000,
-        "BEGIN_DESCRIPTION": ".004 mile(s) after MO 340 E",
-        "END_DESCRIPTION": ".044 mile(s) after CST CHESTERFIELD PKWY EAST S",
-        "OBJECT_ID": 271363729,
-        "layerId": 24,
-        "layerName": "Incident High Point",
-        "severity": "high"
-      }
-    },
     {
       "type": "Feature",
       "id": 269803287,
@@ -118,54 +63,54 @@
     },
     {
       "type": "Feature",
-      "id": 271363846,
+      "id": 271364388,
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -90.33116448599998,
-          38.728164169000024
+          -90.39235634299996,
+          38.74854652500005
         ]
       },
       "properties": {
-        "ESTIMATED_HOUR_DURATION": 1,
+        "ESTIMATED_HOUR_DURATION": 2,
         "LAST_CHANGED_USER": "KIMBRS2",
         "COUNTY_NAME": "ST. LOUIS",
         "DISTRICT_NO": 5,
-        "TRAVELWAY_ID": 6164,
-        "DESIGNATION": "IS",
-        "TRAVELWAY_NAME": "170",
-        "DIRECTION": "W",
-        "DATA_ID": 1047458,
-        "STATIC_DTL_ID": 332346,
-        "TRANSACTION_ID": 69770924,
-        "ACTIVATION_DATE": 1797550909000,
+        "TRAVELWAY_ID": 904089,
+        "DESIGNATION": "RP",
+        "TRAVELWAY_NAME": "US67N TO NATURAL BRIDGE RD",
+        "DIRECTION": "E",
+        "DATA_ID": 1047463,
+        "STATIC_DTL_ID": 332351,
+        "TRANSACTION_ID": 69771559,
+        "ACTIVATION_DATE": 1797557493000,
         "DEACTIVATION_DATE": null,
         "OFFSET": null,
-        "ROUTE": "IS 170 W",
+        "ROUTE": "RP US67N TO NATURAL BRIDGE RD E",
         "DISTRICT_ABBR": "SL",
-        "BEGIN_LOG": 7.49100018,
-        "END_LOG": 7.74100018,
+        "BEGIN_LOG": 0.115000002,
+        "END_LOG": 0.135000005,
         "PRIMARY_IND": "Y",
         "ENTIRE_IND": "Y",
         "ORPHANS_IND": null,
         "OPPOSING_DATA_ID": null,
         "STATUS_CODE": "ACTIVE",
-        "STATUS_DATE": 1797550909000,
-        "START_DATE": 1797550620000,
+        "STATUS_DATE": 1797560652000,
+        "START_DATE": 1797557280000,
         "END_DATE": null,
         "RIVER_NAME": null,
         "DEPTH": 0,
-        "TYPE_CODE": "VEHICLE CRASH",
+        "TYPE_CODE": "OTHER",
         "LEVEL_OF_IMPACT_CODE": "POSSIBLE DELAYS",
-        "EXT_COMMENT": "CRASH I-170 NB AT I-70 RIGHT SHOULDER EST. CLEARANCE TIME: 6:37 PM (-90331172,38728024)",
-        "ATMS_ID": 907590,
+        "EXT_COMMENT": "VEHICLE FIRE US 67 NB TO NATURAL BRIDGE RD BE PREPARED TO STOP EST. CLEARANCE TIME: 9:28 PM (-90393488,38747711)",
+        "ATMS_ID": 907601,
         "ATMS_SOURCE": "29002",
-        "LAST_CHANGED_DATE": 1797550909000,
+        "LAST_CHANGED_DATE": 1797560653000,
         "LOC_LAST_CHANGED_USER": "KIMBRS2",
-        "LOC_LAST_CHANGED_DATE": 1797550909000,
-        "BEGIN_DESCRIPTION": ".013 mile(s) before RP IS170W TO IS70W W",
-        "END_DESCRIPTION": ".023 mile(s) after IS 70 W",
-        "OBJECT_ID": 271363846,
+        "LOC_LAST_CHANGED_DATE": 1797560653000,
+        "BEGIN_DESCRIPTION": ".02 mile(s) before CST NATURAL BRIDGE RD E",
+        "END_DESCRIPTION": "CST NATURAL BRIDGE RD E",
+        "OBJECT_ID": 271364388,
         "layerId": 25,
         "layerName": "Incident Medium Point",
         "severity": "medium"
@@ -173,7 +118,7 @@
     },
     {
       "type": "Feature",
-      "id": 46,
+      "id": 108,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -228,7 +173,7 @@
         "LAST_CHANGED_DATE": "12/02/2026",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 561241,
-        "ESRI_OID": 46,
+        "ESRI_OID": 108,
         "layerId": 26,
         "layerName": "Work Zone High Point",
         "severity": "high"
@@ -236,7 +181,7 @@
     },
     {
       "type": "Feature",
-      "id": 47,
+      "id": 109,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -291,7 +236,7 @@
         "LAST_CHANGED_DATE": "12/02/2026",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 561240,
-        "ESRI_OID": 47,
+        "ESRI_OID": 109,
         "layerId": 26,
         "layerName": "Work Zone High Point",
         "severity": "high"
@@ -299,7 +244,7 @@
     },
     {
       "type": "Feature",
-      "id": 28,
+      "id": 7,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -354,7 +299,7 @@
         "LAST_CHANGED_DATE": "03/12/2025",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 529223,
-        "ESRI_OID": 28,
+        "ESRI_OID": 7,
         "layerId": 26,
         "layerName": "Work Zone High Point",
         "severity": "high"
@@ -362,7 +307,7 @@
     },
     {
       "type": "Feature",
-      "id": 29,
+      "id": 8,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -417,7 +362,7 @@
         "LAST_CHANGED_DATE": "03/12/2025",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 529222,
-        "ESRI_OID": 29,
+        "ESRI_OID": 8,
         "layerId": 26,
         "layerName": "Work Zone High Point",
         "severity": "high"
@@ -425,7 +370,7 @@
     },
     {
       "type": "Feature",
-      "id": 27,
+      "id": 38,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -480,7 +425,7 @@
         "LAST_CHANGED_DATE": "11/20/2026",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 546720,
-        "ESRI_OID": 27,
+        "ESRI_OID": 38,
         "layerId": 26,
         "layerName": "Work Zone High Point",
         "severity": "high"
@@ -488,7 +433,7 @@
     },
     {
       "type": "Feature",
-      "id": 17,
+      "id": 39,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -543,7 +488,7 @@
         "LAST_CHANGED_DATE": "11/20/2026",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 546719,
-        "ESRI_OID": 17,
+        "ESRI_OID": 39,
         "layerId": 26,
         "layerName": "Work Zone High Point",
         "severity": "high"
@@ -551,7 +496,7 @@
     },
     {
       "type": "Feature",
-      "id": 11,
+      "id": 17,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -606,7 +551,7 @@
         "LAST_CHANGED_DATE": "09/04/2025",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 539903,
-        "ESRI_OID": 11,
+        "ESRI_OID": 17,
         "layerId": 26,
         "layerName": "Work Zone High Point",
         "severity": "high"
@@ -614,7 +559,7 @@
     },
     {
       "type": "Feature",
-      "id": 30,
+      "id": 9,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -669,7 +614,7 @@
         "LAST_CHANGED_DATE": "03/12/2025",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 529255,
-        "ESRI_OID": 30,
+        "ESRI_OID": 9,
         "layerId": 26,
         "layerName": "Work Zone High Point",
         "severity": "high"
@@ -677,7 +622,7 @@
     },
     {
       "type": "Feature",
-      "id": 31,
+      "id": 10,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -732,7 +677,7 @@
         "LAST_CHANGED_DATE": "03/12/2025",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 529254,
-        "ESRI_OID": 31,
+        "ESRI_OID": 10,
         "layerId": 26,
         "layerName": "Work Zone High Point",
         "severity": "high"
@@ -1811,75 +1756,6 @@
     },
     {
       "type": "Feature",
-      "id": 271363729,
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -90.55825799499996,
-            38.652878385000065
-          ],
-          [
-            -90.55517282999995,
-            38.65200624800008
-          ],
-          [
-            -90.55031821899996,
-            38.650631875000045
-          ],
-          [
-            -90.54954769499994,
-            38.65042703900008
-          ]
-        ]
-      },
-      "properties": {
-        "DATA_ID": 1047452,
-        "STATIC_DTL_ID": 332340,
-        "TRANSACTION_ID": 69770871,
-        "ACTIVATION_DATE": 1797549069000,
-        "DEACTIVATION_DATE": null,
-        "TRAVELWAY_ID": 6372,
-        "TRAVELWAY_NAME": "64",
-        "DESIGNATION": "IS",
-        "DIRECTION": "E",
-        "OFFSET": null,
-        "ROUTE": "IS 64 E",
-        "COUNTY_NAME": "ST. LOUIS",
-        "DISTRICT_NO": 5,
-        "DISTRICT_ABBR": "SL",
-        "BEGIN_LOG": 19.8600006,
-        "END_LOG": 20.3600006,
-        "PRIMARY_IND": "Y",
-        "ENTIRE_IND": "Y",
-        "ORPHANS_IND": null,
-        "OPPOSING_DATA_ID": null,
-        "STATUS_CODE": "ACTIVE",
-        "STATUS_DATE": 1797549069000,
-        "START_DATE": 1797548820000,
-        "END_DATE": null,
-        "ESTIMATED_HOUR_DURATION": 1,
-        "RIVER_NAME": null,
-        "DEPTH": 0,
-        "TYPE_CODE": "POLICE EMERGENCY",
-        "LEVEL_OF_IMPACT_CODE": "EXPECT DELAYS",
-        "EXT_COMMENT": "EMERGENCY VEHICLES I-64 EB PAST OLIVE BLVD LEFT LANE CLOSED EST. CLEARANCE TIME: 6:07 PM (-90550821,38650729)",
-        "ATMS_ID": 907584,
-        "ATMS_SOURCE": "29002",
-        "LAST_CHANGED_USER": "KIMBRS2",
-        "LAST_CHANGED_DATE": 1797549069000,
-        "LOC_LAST_CHANGED_USER": "KIMBRS2",
-        "LOC_LAST_CHANGED_DATE": 1797549070000,
-        "BEGIN_DESCRIPTION": ".004 mile(s) after MO 340 E",
-        "END_DESCRIPTION": ".044 mile(s) after CST CHESTERFIELD PKWY EAST S",
-        "OBJECT_ID": 271363729,
-        "layerId": 31,
-        "layerName": "Incident High Line",
-        "severity": "high"
-      }
-    },
-    {
-      "type": "Feature",
       "id": 269803287,
       "geometry": {
         "type": "LineString",
@@ -1941,84 +1817,60 @@
     },
     {
       "type": "Feature",
-      "id": 271363846,
+      "id": 271364388,
       "geometry": {
         "type": "LineString",
         "coordinates": [
           [
-            -90.33135076199994,
-            38.72636670000003
+            -90.39249424299999,
+            38.74845038300003
           ],
           [
-            -90.33133323899995,
-            38.72655504800008
-          ],
-          [
-            -90.33122496499999,
-            38.72731950200006
-          ],
-          [
-            -90.33119326999997,
-            38.72793761400004
-          ],
-          [
-            -90.33114829399995,
-            38.72829160600003
-          ],
-          [
-            -90.33110153699994,
-            38.72871583400007
-          ],
-          [
-            -90.33098977399999,
-            38.72964594900003
-          ],
-          [
-            -90.33093119699998,
-            38.72997690200003
+            -90.39221844499997,
+            38.74864266700007
           ]
         ]
       },
       "properties": {
-        "DATA_ID": 1047458,
-        "STATIC_DTL_ID": 332346,
-        "TRANSACTION_ID": 69770924,
-        "ACTIVATION_DATE": 1797550909000,
+        "DATA_ID": 1047463,
+        "STATIC_DTL_ID": 332351,
+        "TRANSACTION_ID": 69771559,
+        "ACTIVATION_DATE": 1797557493000,
         "DEACTIVATION_DATE": null,
-        "TRAVELWAY_ID": 6164,
-        "TRAVELWAY_NAME": "170",
-        "DESIGNATION": "IS",
-        "DIRECTION": "W",
+        "TRAVELWAY_ID": 904089,
+        "TRAVELWAY_NAME": "US67N TO NATURAL BRIDGE RD",
+        "DESIGNATION": "RP",
+        "DIRECTION": "E",
         "OFFSET": null,
-        "ROUTE": "IS 170 W",
+        "ROUTE": "RP US67N TO NATURAL BRIDGE RD E",
         "COUNTY_NAME": "ST. LOUIS",
         "DISTRICT_NO": 5,
         "DISTRICT_ABBR": "SL",
-        "BEGIN_LOG": 7.49100018,
-        "END_LOG": 7.74100018,
+        "BEGIN_LOG": 0.115000002,
+        "END_LOG": 0.135000005,
         "PRIMARY_IND": "Y",
         "ENTIRE_IND": "Y",
         "ORPHANS_IND": null,
         "OPPOSING_DATA_ID": null,
         "STATUS_CODE": "ACTIVE",
-        "STATUS_DATE": 1797550909000,
-        "START_DATE": 1797550620000,
+        "STATUS_DATE": 1797560652000,
+        "START_DATE": 1797557280000,
         "END_DATE": null,
-        "ESTIMATED_HOUR_DURATION": 1,
+        "ESTIMATED_HOUR_DURATION": 2,
         "RIVER_NAME": null,
         "DEPTH": 0,
-        "TYPE_CODE": "VEHICLE CRASH",
+        "TYPE_CODE": "OTHER",
         "LEVEL_OF_IMPACT_CODE": "POSSIBLE DELAYS",
-        "EXT_COMMENT": "CRASH I-170 NB AT I-70 RIGHT SHOULDER EST. CLEARANCE TIME: 6:37 PM (-90331172,38728024)",
-        "ATMS_ID": 907590,
+        "EXT_COMMENT": "VEHICLE FIRE US 67 NB TO NATURAL BRIDGE RD BE PREPARED TO STOP EST. CLEARANCE TIME: 9:28 PM (-90393488,38747711)",
+        "ATMS_ID": 907601,
         "ATMS_SOURCE": "29002",
         "LAST_CHANGED_USER": "KIMBRS2",
-        "LAST_CHANGED_DATE": 1797550909000,
+        "LAST_CHANGED_DATE": 1797560653000,
         "LOC_LAST_CHANGED_USER": "KIMBRS2",
-        "LOC_LAST_CHANGED_DATE": 1797550909000,
-        "BEGIN_DESCRIPTION": ".013 mile(s) before RP IS170W TO IS70W W",
-        "END_DESCRIPTION": ".023 mile(s) after IS 70 W",
-        "OBJECT_ID": 271363846,
+        "LOC_LAST_CHANGED_DATE": 1797560653000,
+        "BEGIN_DESCRIPTION": ".02 mile(s) before CST NATURAL BRIDGE RD E",
+        "END_DESCRIPTION": "CST NATURAL BRIDGE RD E",
+        "OBJECT_ID": 271364388,
         "layerId": 32,
         "layerName": "Incident Medium Line",
         "severity": "medium"
