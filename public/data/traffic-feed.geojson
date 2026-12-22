@@ -1,9 +1,9 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "updatedAt": "2026-12-22T08:01:38.232Z",
+    "updatedAt": "2026-12-22T15:50:05.389Z",
     "source": "MoDOT TravelerInformation ArcGIS REST",
-    "featureCount": 46
+    "featureCount": 52
   },
   "features": [
     {
@@ -63,7 +63,133 @@
     },
     {
       "type": "Feature",
-      "id": 9,
+      "id": 116,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.45499003799995,
+          38.79250427300008
+        ]
+      },
+      "properties": {
+        "OBJECTID": 271393826,
+        "TI_OSOW_ID": null,
+        "TI_WZ_ID": 562153,
+        "LAST_CHANGED_USER": "KRAUSM2",
+        "COUNTY_NAME": "ST. LOUIS",
+        "DISTRICT_NUMBER": 5,
+        "TRAVELWAY_ID": 6162,
+        "DESIGNATION": "MO",
+        "TRAVELWAY_NAME": "370",
+        "DIRECTION": "W",
+        "TW_CONTINUOUS_BEG_LOG": 1.94400001,
+        "TW_COUNTY_BEG_LOG": 0,
+        "TW_CONTINUOUS_END_LOG": 5.18499994,
+        "TW_COUNTY_END_LOG": 0,
+        "STATUS_DATE": null,
+        "START_DATE": "02-MAR-2026",
+        "END_DATE": "31-MAR-2027",
+        "START_TIME": "12:00 AM",
+        "END_TIME": "12:00 AM",
+        "WORK_TYPE": "BRIDGE MAINTENANCE",
+        "NUMBER_LANES_CLOSED": "1",
+        "PROJECT_INSPECTOR": "mike kraus",
+        "MODOT_USERID": "KRAUSM2 (MICHAEL KRAUS)",
+        "MODOT_PHONE": "5732016253",
+        "COMPANY_CONTACT": "MARK HARTMAN",
+        "COMPANY_WORKING": "MILLSTONE WEBER",
+        "COMPANY_PHONE": "3147134064",
+        "OP_TYPE": "CONSTRUCTION CONTRACT",
+        "ORG_CODE": "FCG",
+        "STATUS": "PENDING DIST APPRVL",
+        "WEEKEND": "BOTH",
+        "AADT": 23735,
+        "NHS": "NHS",
+        "ROADWAY_TYPE": "FREEWAY",
+        "DIVIDED_UNDIVIDED": "DIVIDED",
+        "BEG_REF_PT": ".027 mile(s) after CST MISSOURI BOTTOM RD E",
+        "END_REF_PT": ".006 mile(s) after RP MO94 TO MO370W W",
+        "LEVEL_OF_IMPACT": "EXPECT DELAYS",
+        "JOB_NUMBER": "J6p3554",
+        "SPEED_LIMIT": "50",
+        "PRIMARY_INDICATOR": "Y",
+        "ACTIVATION_DATE": "22-DEC-26",
+        "DEACTIVATION_DATE": null,
+        "LAST_CHANGED_DATE": "12/22/2026",
+        "EXTERNAL_COMMENT": " ",
+        "OPPOSING_TI_WZ_ID": 562154,
+        "ESRI_OID": 116,
+        "layerId": 26,
+        "layerName": "Work Zone High Point",
+        "severity": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 118,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.48012227699996,
+          38.805936073000055
+        ]
+      },
+      "properties": {
+        "OBJECTID": 271393834,
+        "TI_OSOW_ID": null,
+        "TI_WZ_ID": 562154,
+        "LAST_CHANGED_USER": "KRAUSM2",
+        "COUNTY_NAME": "ST. CHARLES",
+        "DISTRICT_NUMBER": 5,
+        "TRAVELWAY_ID": 6161,
+        "DESIGNATION": "MO",
+        "TRAVELWAY_NAME": "370",
+        "DIRECTION": "E",
+        "TW_CONTINUOUS_BEG_LOG": 5.77299976,
+        "TW_COUNTY_BEG_LOG": 0,
+        "TW_CONTINUOUS_END_LOG": 9.35299969,
+        "TW_COUNTY_END_LOG": 0,
+        "STATUS_DATE": null,
+        "START_DATE": "02-MAR-2026",
+        "END_DATE": "31-MAR-2027",
+        "START_TIME": "12:00 AM",
+        "END_TIME": "12:00 AM",
+        "WORK_TYPE": "BRIDGE MAINTENANCE",
+        "NUMBER_LANES_CLOSED": "1",
+        "PROJECT_INSPECTOR": "mike kraus",
+        "MODOT_USERID": "KRAUSM2 (MICHAEL KRAUS)",
+        "MODOT_PHONE": "5732016253",
+        "COMPANY_CONTACT": "MARK HARTMAN",
+        "COMPANY_WORKING": "MILLSTONE WEBER",
+        "COMPANY_PHONE": "3147134064",
+        "OP_TYPE": "CONSTRUCTION CONTRACT",
+        "ORG_CODE": "FCG",
+        "STATUS": "PENDING DIST APPRVL",
+        "WEEKEND": "BOTH",
+        "AADT": 18462,
+        "NHS": "NHS",
+        "ROADWAY_TYPE": "FREEWAY",
+        "DIVIDED_UNDIVIDED": "DIVIDED",
+        "BEG_REF_PT": ".003 mile(s) after CRD ELM POINT IND DR E",
+        "END_REF_PT": ".012 mile(s) before MO 141 S",
+        "LEVEL_OF_IMPACT": "EXPECT DELAYS",
+        "JOB_NUMBER": "J6p3554",
+        "SPEED_LIMIT": "50",
+        "PRIMARY_INDICATOR": "Y",
+        "ACTIVATION_DATE": "22-DEC-26",
+        "DEACTIVATION_DATE": null,
+        "LAST_CHANGED_DATE": "12/22/2026",
+        "EXTERNAL_COMMENT": " ",
+        "OPPOSING_TI_WZ_ID": 562153,
+        "ESRI_OID": 118,
+        "layerId": 26,
+        "layerName": "Work Zone High Point",
+        "severity": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 29,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -118,7 +244,7 @@
         "LAST_CHANGED_DATE": "12/02/2026",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 561241,
-        "ESRI_OID": 9,
+        "ESRI_OID": 29,
         "layerId": 26,
         "layerName": "Work Zone High Point",
         "severity": "high"
@@ -126,7 +252,7 @@
     },
     {
       "type": "Feature",
-      "id": 10,
+      "id": 30,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -181,7 +307,7 @@
         "LAST_CHANGED_DATE": "12/02/2026",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 561240,
-        "ESRI_OID": 10,
+        "ESRI_OID": 30,
         "layerId": 26,
         "layerName": "Work Zone High Point",
         "severity": "high"
@@ -189,7 +315,7 @@
     },
     {
       "type": "Feature",
-      "id": 4,
+      "id": 72,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -244,7 +370,7 @@
         "LAST_CHANGED_DATE": "03/12/2025",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 529223,
-        "ESRI_OID": 4,
+        "ESRI_OID": 72,
         "layerId": 26,
         "layerName": "Work Zone High Point",
         "severity": "high"
@@ -252,7 +378,7 @@
     },
     {
       "type": "Feature",
-      "id": 5,
+      "id": 73,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -307,7 +433,7 @@
         "LAST_CHANGED_DATE": "03/12/2025",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 529222,
-        "ESRI_OID": 5,
+        "ESRI_OID": 73,
         "layerId": 26,
         "layerName": "Work Zone High Point",
         "severity": "high"
@@ -315,7 +441,7 @@
     },
     {
       "type": "Feature",
-      "id": 1,
+      "id": 85,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -370,7 +496,7 @@
         "LAST_CHANGED_DATE": "09/04/2025",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 539903,
-        "ESRI_OID": 1,
+        "ESRI_OID": 85,
         "layerId": 26,
         "layerName": "Work Zone High Point",
         "severity": "high"
@@ -378,7 +504,7 @@
     },
     {
       "type": "Feature",
-      "id": 6,
+      "id": 112,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -433,7 +559,7 @@
         "LAST_CHANGED_DATE": "03/12/2025",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 529255,
-        "ESRI_OID": 6,
+        "ESRI_OID": 112,
         "layerId": 26,
         "layerName": "Work Zone High Point",
         "severity": "high"
@@ -441,7 +567,7 @@
     },
     {
       "type": "Feature",
-      "id": 7,
+      "id": 113,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -496,7 +622,7 @@
         "LAST_CHANGED_DATE": "03/12/2025",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 529254,
-        "ESRI_OID": 7,
+        "ESRI_OID": 113,
         "layerId": 26,
         "layerName": "Work Zone High Point",
         "severity": "high"
@@ -623,6 +749,69 @@
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 555037,
         "ESRI_OID": 10,
+        "layerId": 27,
+        "layerName": "Work Zone Medium Point",
+        "severity": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 94,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.40663475799994,
+          38.56959373700005
+        ]
+      },
+      "properties": {
+        "OBJECTID": 271393072,
+        "TI_OSOW_ID": null,
+        "TI_WZ_ID": 562145,
+        "LAST_CHANGED_USER": "GRAHAP1",
+        "COUNTY_NAME": "ST. LOUIS",
+        "DISTRICT_NUMBER": 5,
+        "TRAVELWAY_ID": 15,
+        "DESIGNATION": "US",
+        "TRAVELWAY_NAME": "67",
+        "DIRECTION": "S",
+        "TW_CONTINUOUS_BEG_LOG": 30.1350002,
+        "TW_COUNTY_BEG_LOG": 0,
+        "TW_CONTINUOUS_END_LOG": 30.2609997,
+        "TW_COUNTY_END_LOG": 0,
+        "STATUS_DATE": null,
+        "START_DATE": "21-DEC-2026",
+        "END_DATE": "31-DEC-2026",
+        "START_TIME": "09:00 AM",
+        "END_TIME": "03:30 PM",
+        "WORK_TYPE": "PERMIT OR UTILITY WORK",
+        "NUMBER_LANES_CLOSED": "1",
+        "PROJECT_INSPECTOR": null,
+        "MODOT_USERID": "BELCHS1 (STEVEN BELCHER)",
+        "MODOT_PHONE": "3146247382",
+        "COMPANY_CONTACT": "Jody Crossno",
+        "COMPANY_WORKING": "Cannon Utility Services",
+        "COMPANY_PHONE": "6189798052",
+        "OP_TYPE": "PERMIT",
+        "ORG_CODE": "7FTE",
+        "STATUS": "ACTIVE",
+        "WEEKEND": "NONE",
+        "AADT": 18734,
+        "NHS": "NOS",
+        "ROADWAY_TYPE": "MULTI-LANE",
+        "DIVIDED_UNDIVIDED": "UNDIVIDED",
+        "BEG_REF_PT": ".002 mile(s) before CST ROSE HILL AVE E",
+        "END_REF_PT": ".027 mile(s) after RR SL AND SF RAILROAD E",
+        "LEVEL_OF_IMPACT": "POSSIBLE DELAYS",
+        "JOB_NUMBER": "SL-26-120323",
+        "SPEED_LIMIT": "NONE",
+        "PRIMARY_INDICATOR": "N",
+        "ACTIVATION_DATE": "22-DEC-26",
+        "DEACTIVATION_DATE": null,
+        "LAST_CHANGED_DATE": "12/22/2026",
+        "EXTERNAL_COMMENT": " ",
+        "OPPOSING_TI_WZ_ID": 562023,
+        "ESRI_OID": 94,
         "layerId": 27,
         "layerName": "Work Zone Medium Point",
         "severity": "medium"
@@ -1097,8 +1286,8 @@
         "STATUS_DATE": null,
         "START_DATE": "24-AUG-2026",
         "END_DATE": "03-MAY-2027",
-        "START_TIME": "08:30 AM",
-        "END_TIME": "03:00 PM",
+        "START_TIME": "07:00 AM",
+        "END_TIME": "02:00 PM",
         "WORK_TYPE": "SIDEWALK/ADA IMPROVEMENTS",
         "NUMBER_LANES_CLOSED": "1",
         "PROJECT_INSPECTOR": "Joshua Dieboold",
@@ -1123,7 +1312,7 @@
         "PRIMARY_INDICATOR": "Y",
         "ACTIVATION_DATE": "14-JUL-26",
         "DEACTIVATION_DATE": null,
-        "LAST_CHANGED_DATE": "12/18/2026",
+        "LAST_CHANGED_DATE": "12/22/2026",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 549222,
         "ESRI_OID": 37,
@@ -1505,6 +1694,328 @@
         "OBJECT_ID": 269803287,
         "layerId": 31,
         "layerName": "Incident High Line",
+        "severity": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 116,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -90.42522744799999,
+            38.789640435000024
+          ],
+          [
+            -90.42567368899995,
+            38.78976484700007
+          ],
+          [
+            -90.42635868399998,
+            38.78989246300006
+          ],
+          [
+            -90.42712769699995,
+            38.78998759500007
+          ],
+          [
+            -90.44035958499995,
+            38.79140162300007
+          ],
+          [
+            -90.44382293499996,
+            38.791680702000065
+          ],
+          [
+            -90.44682802899996,
+            38.79190259400008
+          ],
+          [
+            -90.45135244899996,
+            38.792236984000056
+          ],
+          [
+            -90.45226666899998,
+            38.79230083300007
+          ],
+          [
+            -90.45514008699996,
+            38.79251548000008
+          ],
+          [
+            -90.45571127699998,
+            38.79259086400003
+          ],
+          [
+            -90.45671939399995,
+            38.79279496000004
+          ],
+          [
+            -90.45725053299998,
+            38.79293905500003
+          ],
+          [
+            -90.45814143799998,
+            38.79324070400003
+          ],
+          [
+            -90.45935706699998,
+            38.79379921900005
+          ],
+          [
+            -90.46404956199996,
+            38.796573023000064
+          ],
+          [
+            -90.46681847499997,
+            38.798287164000044
+          ],
+          [
+            -90.46692865499995,
+            38.798363308000035
+          ],
+          [
+            -90.47028199899995,
+            38.80034326400005
+          ],
+          [
+            -90.47118154099996,
+            38.800851013000056
+          ],
+          [
+            -90.47535038299998,
+            38.80332623500004
+          ],
+          [
+            -90.47598174499996,
+            38.80368216000005
+          ],
+          [
+            -90.47940736499999,
+            38.80571593800005
+          ],
+          [
+            -90.47949587699998,
+            38.80576846200006
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 271393826,
+        "TI_OSOW_ID": null,
+        "ID": 562153,
+        "LAST_CHANGED_USER": "KRAUSM2",
+        "COUNTY_NAME": "ST. LOUIS",
+        "DISTRICT_NUMBER": 5,
+        "TRAVELWAY_ID": 6162,
+        "DESIGNATION": "MO",
+        "TRAVELWAY_NAME": "370",
+        "DIRECTION": "W",
+        "TW_CONTINUOUS_BEG_LOG": 1.94400001,
+        "TW_COUNTY_BEG_LOG": 0,
+        "TW_CONTINUOUS_END_LOG": 5.18499994,
+        "TW_COUNTY_END_LOG": 0,
+        "STATUS_DATE": null,
+        "START_DATE": "02-MAR-2026",
+        "END_DATE": "31-MAR-2027",
+        "START_TIME": "12:00 AM",
+        "END_TIME": "12:00 AM",
+        "WORK_TYPE": "BRIDGE MAINTENANCE",
+        "NUMBER_LANES_CLOSED": "1",
+        "MODOT_USERID": "KRAUSM2 (MICHAEL KRAUS)",
+        "MODOT_PHONE": "5732016253",
+        "COMPANY_CONTACT": "MARK HARTMAN",
+        "COMPANY_WORKING": "MILLSTONE WEBER",
+        "COMPANY_PHONE": "3147134064",
+        "OP_TYPE": "CONSTRUCTION CONTRACT",
+        "ORG_CODE": "FCG",
+        "STATUS": "PENDING DIST APPRVL",
+        "WEEKEND": "BOTH",
+        "AADT": 23735,
+        "NHS": "NHS",
+        "ROADWAY_TYPE": "FREEWAY",
+        "DIVIDED_UNDIVIDED": "DIVIDED",
+        "BEG_REF_PT": ".027 mile(s) after CST MISSOURI BOTTOM RD E",
+        "END_REF_PT": ".006 mile(s) after RP MO94 TO MO370W W",
+        "LEVEL_OF_IMPACT": "EXPECT DELAYS",
+        "JOB_NUMBER": "J6p3554",
+        "SPEED_LIMIT": "50",
+        "PRIMARY_INDICATOR": "Y",
+        "ACTIVATION_DATE": "22-DEC-26",
+        "DEACTIVATION_DATE": null,
+        "LAST_CHANGED_DATE": "12/22/2026",
+        "OPPOSING_TI_WZ_ID": 562154,
+        "ESRI_OID": 116,
+        "layerId": 33,
+        "layerName": "Work Zone High Line",
+        "severity": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 117,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -90.50660359899996,
+            38.82095052200003
+          ],
+          [
+            -90.49932952099994,
+            38.81889148700003
+          ],
+          [
+            -90.49874853399996,
+            38.818688337000026
+          ],
+          [
+            -90.49811186199997,
+            38.81842200300008
+          ],
+          [
+            -90.49721375599995,
+            38.81796413200004
+          ],
+          [
+            -90.49638680199996,
+            38.817439594000064
+          ],
+          [
+            -90.49499434699999,
+            38.81643139700003
+          ],
+          [
+            -90.48393877499996,
+            38.808347250000054
+          ],
+          [
+            -90.48276037899996,
+            38.80754948900005
+          ],
+          [
+            -90.48152581599999,
+            38.80679260000005
+          ],
+          [
+            -90.47925504999995,
+            38.80540681800005
+          ],
+          [
+            -90.47798928899994,
+            38.804679941000074
+          ],
+          [
+            -90.47537969599995,
+            38.803119396000056
+          ],
+          [
+            -90.47258085499999,
+            38.80143631900006
+          ],
+          [
+            -90.47126787399998,
+            38.80066455200006
+          ],
+          [
+            -90.47042032099995,
+            38.80017623200007
+          ],
+          [
+            -90.46705910999998,
+            38.79819714200005
+          ],
+          [
+            -90.46694704399994,
+            38.79812418700004
+          ],
+          [
+            -90.46171093899994,
+            38.79496986000004
+          ],
+          [
+            -90.45927793799996,
+            38.79355721200005
+          ],
+          [
+            -90.45851777099995,
+            38.79321075200005
+          ],
+          [
+            -90.45791432099998,
+            38.79298020700003
+          ],
+          [
+            -90.45727353199999,
+            38.79277173600008
+          ],
+          [
+            -90.45656667799994,
+            38.792587852000054
+          ],
+          [
+            -90.45592789299997,
+            38.79246114000006
+          ],
+          [
+            -90.45494926699996,
+            38.79233110900003
+          ],
+          [
+            -90.45263145099995,
+            38.79216540300007
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 271393834,
+        "TI_OSOW_ID": null,
+        "ID": 562154,
+        "LAST_CHANGED_USER": "KRAUSM2",
+        "COUNTY_NAME": "ST. CHARLES",
+        "DISTRICT_NUMBER": 5,
+        "TRAVELWAY_ID": 6161,
+        "DESIGNATION": "MO",
+        "TRAVELWAY_NAME": "370",
+        "DIRECTION": "E",
+        "TW_CONTINUOUS_BEG_LOG": 5.77299976,
+        "TW_COUNTY_BEG_LOG": 0,
+        "TW_CONTINUOUS_END_LOG": 9.35299969,
+        "TW_COUNTY_END_LOG": 0,
+        "STATUS_DATE": null,
+        "START_DATE": "02-MAR-2026",
+        "END_DATE": "31-MAR-2027",
+        "START_TIME": "12:00 AM",
+        "END_TIME": "12:00 AM",
+        "WORK_TYPE": "BRIDGE MAINTENANCE",
+        "NUMBER_LANES_CLOSED": "1",
+        "MODOT_USERID": "KRAUSM2 (MICHAEL KRAUS)",
+        "MODOT_PHONE": "5732016253",
+        "COMPANY_CONTACT": "MARK HARTMAN",
+        "COMPANY_WORKING": "MILLSTONE WEBER",
+        "COMPANY_PHONE": "3147134064",
+        "OP_TYPE": "CONSTRUCTION CONTRACT",
+        "ORG_CODE": "FCG",
+        "STATUS": "PENDING DIST APPRVL",
+        "WEEKEND": "BOTH",
+        "AADT": 18462,
+        "NHS": "NHS",
+        "ROADWAY_TYPE": "FREEWAY",
+        "DIVIDED_UNDIVIDED": "DIVIDED",
+        "BEG_REF_PT": ".003 mile(s) after CRD ELM POINT IND DR E",
+        "END_REF_PT": ".012 mile(s) before MO 141 S",
+        "LEVEL_OF_IMPACT": "EXPECT DELAYS",
+        "JOB_NUMBER": "J6p3554",
+        "SPEED_LIMIT": "50",
+        "PRIMARY_INDICATOR": "Y",
+        "ACTIVATION_DATE": "22-DEC-26",
+        "DEACTIVATION_DATE": null,
+        "LAST_CHANGED_DATE": "12/22/2026",
+        "OPPOSING_TI_WZ_ID": 562153,
+        "ESRI_OID": 117,
+        "layerId": 33,
+        "layerName": "Work Zone High Line",
         "severity": "high"
       }
     },
@@ -2395,7 +2906,7 @@
     },
     {
       "type": "Feature",
-      "id": 9,
+      "id": 12,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -2506,7 +3017,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "07/21/2026",
         "OPPOSING_TI_WZ_ID": 555038,
-        "ESRI_OID": 9,
+        "ESRI_OID": 12,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -2514,7 +3025,7 @@
     },
     {
       "type": "Feature",
-      "id": 10,
+      "id": 13,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -2645,7 +3156,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "07/21/2026",
         "OPPOSING_TI_WZ_ID": 555037,
-        "ESRI_OID": 10,
+        "ESRI_OID": 13,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -2653,7 +3164,86 @@
     },
     {
       "type": "Feature",
-      "id": 14,
+      "id": 94,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -90.40660807499995,
+            38.570503975000065
+          ],
+          [
+            -90.40660878299997,
+            38.57047502100005
+          ],
+          [
+            -90.40663986799996,
+            38.569420370000046
+          ],
+          [
+            -90.40665524299999,
+            38.56907172900003
+          ],
+          [
+            -90.40667794699999,
+            38.56868037600003
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 271393072,
+        "TI_OSOW_ID": null,
+        "ID": 562145,
+        "LAST_CHANGED_USER": "GRAHAP1",
+        "COUNTY_NAME": "ST. LOUIS",
+        "DISTRICT_NUMBER": 5,
+        "TRAVELWAY_ID": 15,
+        "DESIGNATION": "US",
+        "TRAVELWAY_NAME": "67",
+        "DIRECTION": "S",
+        "TW_CONTINUOUS_BEG_LOG": 30.1350002,
+        "TW_COUNTY_BEG_LOG": 0,
+        "TW_CONTINUOUS_END_LOG": 30.2609997,
+        "TW_COUNTY_END_LOG": 0,
+        "STATUS_DATE": null,
+        "START_DATE": "21-DEC-2026",
+        "END_DATE": "31-DEC-2026",
+        "START_TIME": "09:00 AM",
+        "END_TIME": "03:30 PM",
+        "WORK_TYPE": "PERMIT OR UTILITY WORK",
+        "NUMBER_LANES_CLOSED": "1",
+        "MODOT_USERID": "BELCHS1 (STEVEN BELCHER)",
+        "MODOT_PHONE": "3146247382",
+        "COMPANY_CONTACT": "Jody Crossno",
+        "COMPANY_WORKING": "Cannon Utility Services",
+        "COMPANY_PHONE": "6189798052",
+        "OP_TYPE": "PERMIT",
+        "ORG_CODE": "7FTE",
+        "STATUS": "ACTIVE",
+        "WEEKEND": "NONE",
+        "AADT": 18734,
+        "NHS": "NOS",
+        "ROADWAY_TYPE": "MULTI-LANE",
+        "DIVIDED_UNDIVIDED": "UNDIVIDED",
+        "BEG_REF_PT": ".002 mile(s) before CST ROSE HILL AVE E",
+        "END_REF_PT": ".027 mile(s) after RR SL AND SF RAILROAD E",
+        "LEVEL_OF_IMPACT": "POSSIBLE DELAYS",
+        "JOB_NUMBER": "SL-26-120323",
+        "SPEED_LIMIT": "NONE",
+        "PRIMARY_INDICATOR": "N",
+        "ACTIVATION_DATE": "22-DEC-26",
+        "DEACTIVATION_DATE": null,
+        "LAST_CHANGED_DATE": "12/22/2026",
+        "OPPOSING_TI_WZ_ID": 562023,
+        "ESRI_OID": 94,
+        "layerId": 34,
+        "layerName": "Work Zone Medium Line",
+        "severity": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 5,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -2716,7 +3306,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "11/20/2026",
         "OPPOSING_TI_WZ_ID": 561094,
-        "ESRI_OID": 14,
+        "ESRI_OID": 5,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -2724,7 +3314,7 @@
     },
     {
       "type": "Feature",
-      "id": 15,
+      "id": 1,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -2799,7 +3389,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "07/29/2026",
         "OPPOSING_TI_WZ_ID": 551686,
-        "ESRI_OID": 15,
+        "ESRI_OID": 1,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -2807,7 +3397,7 @@
     },
     {
       "type": "Feature",
-      "id": 16,
+      "id": 10,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -3138,7 +3728,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "03/18/2026",
         "OPPOSING_TI_WZ_ID": 547883,
-        "ESRI_OID": 16,
+        "ESRI_OID": 10,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -3146,7 +3736,7 @@
     },
     {
       "type": "Feature",
-      "id": 19,
+      "id": 11,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -3237,7 +3827,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "03/18/2026",
         "OPPOSING_TI_WZ_ID": 547884,
-        "ESRI_OID": 19,
+        "ESRI_OID": 11,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -3245,7 +3835,7 @@
     },
     {
       "type": "Feature",
-      "id": 32,
+      "id": 6,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -3368,7 +3958,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "12/18/2026",
         "OPPOSING_TI_WZ_ID": 547275,
-        "ESRI_OID": 32,
+        "ESRI_OID": 6,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -3376,7 +3966,7 @@
     },
     {
       "type": "Feature",
-      "id": 33,
+      "id": 8,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -3559,7 +4149,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "12/09/2026",
         "OPPOSING_TI_WZ_ID": 551699,
-        "ESRI_OID": 33,
+        "ESRI_OID": 8,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -3567,7 +4157,7 @@
     },
     {
       "type": "Feature",
-      "id": 35,
+      "id": 9,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -4022,7 +4612,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "09/04/2026",
         "OPPOSING_TI_WZ_ID": 539271,
-        "ESRI_OID": 35,
+        "ESRI_OID": 9,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -4030,7 +4620,7 @@
     },
     {
       "type": "Feature",
-      "id": 37,
+      "id": 15,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -4178,8 +4768,8 @@
         "STATUS_DATE": null,
         "START_DATE": "24-AUG-2026",
         "END_DATE": "03-MAY-2027",
-        "START_TIME": "08:30 AM",
-        "END_TIME": "03:00 PM",
+        "START_TIME": "07:00 AM",
+        "END_TIME": "02:00 PM",
         "WORK_TYPE": "SIDEWALK/ADA IMPROVEMENTS",
         "NUMBER_LANES_CLOSED": "1",
         "MODOT_USERID": "DIEBOJ1 (JOSHUA DIEBOLD)",
@@ -4203,9 +4793,9 @@
         "PRIMARY_INDICATOR": "Y",
         "ACTIVATION_DATE": "14-JUL-26",
         "DEACTIVATION_DATE": null,
-        "LAST_CHANGED_DATE": "12/18/2026",
+        "LAST_CHANGED_DATE": "12/22/2026",
         "OPPOSING_TI_WZ_ID": 549222,
-        "ESRI_OID": 37,
+        "ESRI_OID": 15,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -4213,7 +4803,7 @@
     },
     {
       "type": "Feature",
-      "id": 46,
+      "id": 4,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -4444,7 +5034,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "12/09/2026",
         "OPPOSING_TI_WZ_ID": 558952,
-        "ESRI_OID": 46,
+        "ESRI_OID": 4,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -4452,7 +5042,7 @@
     },
     {
       "type": "Feature",
-      "id": 74,
+      "id": 7,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -4567,7 +5157,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "12/09/2026",
         "OPPOSING_TI_WZ_ID": 561765,
-        "ESRI_OID": 74,
+        "ESRI_OID": 7,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -4575,7 +5165,7 @@
     },
     {
       "type": "Feature",
-      "id": 83,
+      "id": 2,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -4650,7 +5240,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "09/17/2026",
         "OPPOSING_TI_WZ_ID": 558199,
-        "ESRI_OID": 83,
+        "ESRI_OID": 2,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -4658,7 +5248,7 @@
     },
     {
       "type": "Feature",
-      "id": 86,
+      "id": 3,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -4737,7 +5327,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "09/17/2026",
         "OPPOSING_TI_WZ_ID": 558198,
-        "ESRI_OID": 86,
+        "ESRI_OID": 3,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -4745,7 +5335,7 @@
     },
     {
       "type": "Feature",
-      "id": 91,
+      "id": 14,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -4820,7 +5410,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "11/17/2026",
         "OPPOSING_TI_WZ_ID": 550719,
-        "ESRI_OID": 91,
+        "ESRI_OID": 14,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
