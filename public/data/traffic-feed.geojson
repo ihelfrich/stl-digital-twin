@@ -1,9 +1,9 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "updatedAt": "2026-12-23T20:46:02.315Z",
+    "updatedAt": "2026-12-24T00:56:24.273Z",
     "source": "MoDOT TravelerInformation ArcGIS REST",
-    "featureCount": 52
+    "featureCount": 54
   },
   "features": [
     {
@@ -63,12 +63,12 @@
     },
     {
       "type": "Feature",
-      "id": 271414345,
+      "id": 271429873,
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -90.33235174299995,
-          38.62960195100004
+          -90.44827836799999,
+          38.65315777300003
         ]
       },
       "properties": {
@@ -76,44 +76,99 @@
         "LAST_CHANGED_USER": "KIMBRS2",
         "COUNTY_NAME": "ST. LOUIS",
         "DISTRICT_NO": 5,
-        "TRAVELWAY_ID": 6372,
+        "TRAVELWAY_ID": 6136,
         "DESIGNATION": "IS",
-        "TRAVELWAY_NAME": "64",
-        "DIRECTION": "E",
-        "DATA_ID": 1048239,
-        "STATIC_DTL_ID": 332694,
-        "TRANSACTION_ID": 69792446,
-        "ACTIVATION_DATE": 1798058130000,
+        "TRAVELWAY_NAME": "270",
+        "DIRECTION": "W",
+        "DATA_ID": 1048310,
+        "STATIC_DTL_ID": 332720,
+        "TRANSACTION_ID": 69796978,
+        "ACTIVATION_DATE": 1798071914000,
         "DEACTIVATION_DATE": null,
         "OFFSET": null,
-        "ROUTE": "IS 64 E",
+        "ROUTE": "IS 270 W",
         "DISTRICT_ABBR": "SL",
-        "BEGIN_LOG": 32.137001,
-        "END_LOG": 32.637001,
+        "BEGIN_LOG": 21.9640007,
+        "END_LOG": 22.2140007,
         "PRIMARY_IND": "Y",
         "ENTIRE_IND": "Y",
         "ORPHANS_IND": null,
         "OPPOSING_DATA_ID": null,
         "STATUS_CODE": "ACTIVE",
-        "STATUS_DATE": 1798058130000,
-        "START_DATE": 1798057800000,
+        "STATUS_DATE": 1798072887000,
+        "START_DATE": 1798071600000,
         "END_DATE": null,
         "RIVER_NAME": null,
         "DEPTH": 0,
         "TYPE_CODE": "VEHICLE CRASH",
-        "LEVEL_OF_IMPACT_CODE": "EXPECT DELAYS",
-        "EXT_COMMENT": "CRASH I-64 EB PAST HANLEY RD RIGHT LANE CLOSED EST. CLEARANCE TIME: 3:30 PM (-90327933,38629394)",
-        "ATMS_ID": 908312,
+        "LEVEL_OF_IMPACT_CODE": "POSSIBLE DELAYS",
+        "EXT_COMMENT": "CRASH I-270 SB PAST LADUE RD RIGHT SHOULDER EST. CLEARANCE TIME: 7:20 PM (-90448442,38651386)",
+        "ATMS_ID": 908356,
         "ATMS_SOURCE": "29002",
-        "LAST_CHANGED_DATE": 1798058130000,
+        "LAST_CHANGED_DATE": 1798072887000,
         "LOC_LAST_CHANGED_USER": "KIMBRS2",
-        "LOC_LAST_CHANGED_DATE": 1798058131000,
-        "BEGIN_DESCRIPTION": ".011 mile(s) before RP IS170E TO IS64E E",
-        "END_DESCRIPTION": ".002 mile(s) after CST BOLAND PL S",
-        "OBJECT_ID": 271414345,
-        "layerId": 24,
-        "layerName": "Incident High Point",
-        "severity": "high"
+        "LOC_LAST_CHANGED_DATE": 1798072887000,
+        "BEGIN_DESCRIPTION": ".037 mile(s) after RT AB E",
+        "END_DESCRIPTION": ".152 mile(s) after RP RTAB TO IS270W W",
+        "OBJECT_ID": 271429873,
+        "layerId": 25,
+        "layerName": "Incident Medium Point",
+        "severity": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 271426427,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.40559944999995,
+          38.769924084000024
+        ]
+      },
+      "properties": {
+        "ESTIMATED_HOUR_DURATION": 3,
+        "LAST_CHANGED_USER": "KIMBRS2",
+        "COUNTY_NAME": "ST. LOUIS",
+        "DISTRICT_NO": 5,
+        "TRAVELWAY_ID": 6161,
+        "DESIGNATION": "MO",
+        "TRAVELWAY_NAME": "370",
+        "DIRECTION": "E",
+        "DATA_ID": 1048280,
+        "STATIC_DTL_ID": 332712,
+        "TRANSACTION_ID": 69795969,
+        "ACTIVATION_DATE": 1798064363000,
+        "DEACTIVATION_DATE": null,
+        "OFFSET": null,
+        "ROUTE": "MO 370 E",
+        "DISTRICT_ABBR": "SL",
+        "BEGIN_LOG": 12.6120005,
+        "END_LOG": 12.632,
+        "PRIMARY_IND": "Y",
+        "ENTIRE_IND": "Y",
+        "ORPHANS_IND": null,
+        "OPPOSING_DATA_ID": null,
+        "STATUS_CODE": "ACTIVE",
+        "STATUS_DATE": 1798071425000,
+        "START_DATE": 1798064040000,
+        "END_DATE": null,
+        "RIVER_NAME": null,
+        "DEPTH": 0,
+        "TYPE_CODE": "OTHER",
+        "LEVEL_OF_IMPACT_CODE": "POSSIBLE DELAYS",
+        "EXT_COMMENT": "STALLED VEHICLE MO 370 EB AT I-270 WB BE PREPARED TO STOP EST. CLEARANCE TIME: 7:14 PM (-90406947,38770089)",
+        "ATMS_ID": 908333,
+        "ATMS_SOURCE": "29002",
+        "LAST_CHANGED_DATE": 1798071425000,
+        "LOC_LAST_CHANGED_USER": "KIMBRS2",
+        "LOC_LAST_CHANGED_DATE": 1798071425000,
+        "BEGIN_DESCRIPTION": ".014 mile(s) after RP MO370E TO MISSOURI BOTTOM RD E",
+        "END_DESCRIPTION": ".034 mile(s) after RP MO370E TO MISSOURI BOTTOM RD E",
+        "OBJECT_ID": 271426427,
+        "layerId": 25,
+        "layerName": "Incident Medium Point",
+        "severity": "medium"
       }
     },
     {
@@ -244,7 +299,7 @@
     },
     {
       "type": "Feature",
-      "id": 30,
+      "id": 33,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -299,7 +354,7 @@
         "LAST_CHANGED_DATE": "12/02/2026",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 561241,
-        "ESRI_OID": 30,
+        "ESRI_OID": 33,
         "layerId": 26,
         "layerName": "Work Zone High Point",
         "severity": "high"
@@ -307,7 +362,7 @@
     },
     {
       "type": "Feature",
-      "id": 31,
+      "id": 34,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -362,7 +417,7 @@
         "LAST_CHANGED_DATE": "12/02/2026",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 561240,
-        "ESRI_OID": 31,
+        "ESRI_OID": 34,
         "layerId": 26,
         "layerName": "Work Zone High Point",
         "severity": "high"
@@ -370,7 +425,7 @@
     },
     {
       "type": "Feature",
-      "id": 72,
+      "id": 16,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -425,7 +480,7 @@
         "LAST_CHANGED_DATE": "03/12/2025",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 529223,
-        "ESRI_OID": 72,
+        "ESRI_OID": 16,
         "layerId": 26,
         "layerName": "Work Zone High Point",
         "severity": "high"
@@ -433,7 +488,7 @@
     },
     {
       "type": "Feature",
-      "id": 73,
+      "id": 17,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -488,7 +543,7 @@
         "LAST_CHANGED_DATE": "03/12/2025",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 529222,
-        "ESRI_OID": 73,
+        "ESRI_OID": 17,
         "layerId": 26,
         "layerName": "Work Zone High Point",
         "severity": "high"
@@ -496,7 +551,7 @@
     },
     {
       "type": "Feature",
-      "id": 84,
+      "id": 1,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -551,7 +606,7 @@
         "LAST_CHANGED_DATE": "09/04/2025",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 539903,
-        "ESRI_OID": 84,
+        "ESRI_OID": 1,
         "layerId": 26,
         "layerName": "Work Zone High Point",
         "severity": "high"
@@ -559,7 +614,7 @@
     },
     {
       "type": "Feature",
-      "id": 111,
+      "id": 18,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -614,7 +669,7 @@
         "LAST_CHANGED_DATE": "03/12/2025",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 529255,
-        "ESRI_OID": 111,
+        "ESRI_OID": 18,
         "layerId": 26,
         "layerName": "Work Zone High Point",
         "severity": "high"
@@ -622,7 +677,7 @@
     },
     {
       "type": "Feature",
-      "id": 112,
+      "id": 19,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -677,7 +732,7 @@
         "LAST_CHANGED_DATE": "03/12/2025",
         "EXTERNAL_COMMENT": " ",
         "OPPOSING_TI_WZ_ID": 529254,
-        "ESRI_OID": 112,
+        "ESRI_OID": 19,
         "layerId": 26,
         "layerName": "Work Zone High Point",
         "severity": "high"
@@ -1691,91 +1746,132 @@
     },
     {
       "type": "Feature",
-      "id": 271414345,
+      "id": 271429873,
       "geometry": {
         "type": "LineString",
         "coordinates": [
           [
-            -90.33698522399999,
-            38.62967740000005
+            -90.44827238999994,
+            38.65497251600004
           ],
           [
-            -90.33678218799997,
-            38.629676774000075
+            -90.44828049199998,
+            38.65354918000003
           ],
           [
-            -90.33490685699996,
-            38.62967430200007
+            -90.44827565499997,
+            38.65265757900005
           ],
           [
-            -90.33368379999996,
-            38.629646308000076
-          ],
-          [
-            -90.32992814399995,
-            38.62952120500006
-          ],
-          [
-            -90.32979114099999,
-            38.62951790100004
-          ],
-          [
-            -90.32859316599996,
-            38.62946941100006
-          ],
-          [
-            -90.32776941299994,
-            38.62944300500004
-          ],
-          [
-            -90.32773247999995,
-            38.62944156400005
+            -90.44841882399999,
+            38.65135050400005
           ]
         ]
       },
       "properties": {
-        "DATA_ID": 1048239,
-        "STATIC_DTL_ID": 332694,
-        "TRANSACTION_ID": 69792446,
-        "ACTIVATION_DATE": 1798058130000,
+        "DATA_ID": 1048310,
+        "STATIC_DTL_ID": 332720,
+        "TRANSACTION_ID": 69796978,
+        "ACTIVATION_DATE": 1798071914000,
         "DEACTIVATION_DATE": null,
-        "TRAVELWAY_ID": 6372,
-        "TRAVELWAY_NAME": "64",
+        "TRAVELWAY_ID": 6136,
+        "TRAVELWAY_NAME": "270",
         "DESIGNATION": "IS",
-        "DIRECTION": "E",
+        "DIRECTION": "W",
         "OFFSET": null,
-        "ROUTE": "IS 64 E",
+        "ROUTE": "IS 270 W",
         "COUNTY_NAME": "ST. LOUIS",
         "DISTRICT_NO": 5,
         "DISTRICT_ABBR": "SL",
-        "BEGIN_LOG": 32.137001,
-        "END_LOG": 32.637001,
+        "BEGIN_LOG": 21.9640007,
+        "END_LOG": 22.2140007,
         "PRIMARY_IND": "Y",
         "ENTIRE_IND": "Y",
         "ORPHANS_IND": null,
         "OPPOSING_DATA_ID": null,
         "STATUS_CODE": "ACTIVE",
-        "STATUS_DATE": 1798058130000,
-        "START_DATE": 1798057800000,
+        "STATUS_DATE": 1798072887000,
+        "START_DATE": 1798071600000,
         "END_DATE": null,
         "ESTIMATED_HOUR_DURATION": 1,
         "RIVER_NAME": null,
         "DEPTH": 0,
         "TYPE_CODE": "VEHICLE CRASH",
-        "LEVEL_OF_IMPACT_CODE": "EXPECT DELAYS",
-        "EXT_COMMENT": "CRASH I-64 EB PAST HANLEY RD RIGHT LANE CLOSED EST. CLEARANCE TIME: 3:30 PM (-90327933,38629394)",
-        "ATMS_ID": 908312,
+        "LEVEL_OF_IMPACT_CODE": "POSSIBLE DELAYS",
+        "EXT_COMMENT": "CRASH I-270 SB PAST LADUE RD RIGHT SHOULDER EST. CLEARANCE TIME: 7:20 PM (-90448442,38651386)",
+        "ATMS_ID": 908356,
         "ATMS_SOURCE": "29002",
         "LAST_CHANGED_USER": "KIMBRS2",
-        "LAST_CHANGED_DATE": 1798058130000,
+        "LAST_CHANGED_DATE": 1798072887000,
         "LOC_LAST_CHANGED_USER": "KIMBRS2",
-        "LOC_LAST_CHANGED_DATE": 1798058131000,
-        "BEGIN_DESCRIPTION": ".011 mile(s) before RP IS170E TO IS64E E",
-        "END_DESCRIPTION": ".002 mile(s) after CST BOLAND PL S",
-        "OBJECT_ID": 271414345,
-        "layerId": 31,
-        "layerName": "Incident High Line",
-        "severity": "high"
+        "LOC_LAST_CHANGED_DATE": 1798072887000,
+        "BEGIN_DESCRIPTION": ".037 mile(s) after RT AB E",
+        "END_DESCRIPTION": ".152 mile(s) after RP RTAB TO IS270W W",
+        "OBJECT_ID": 271429873,
+        "layerId": 32,
+        "layerName": "Incident Medium Line",
+        "severity": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 271426427,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -90.40578439099994,
+            38.76991415600003
+          ],
+          [
+            -90.40541450899997,
+            38.76993401100003
+          ]
+        ]
+      },
+      "properties": {
+        "DATA_ID": 1048280,
+        "STATIC_DTL_ID": 332712,
+        "TRANSACTION_ID": 69795969,
+        "ACTIVATION_DATE": 1798064363000,
+        "DEACTIVATION_DATE": null,
+        "TRAVELWAY_ID": 6161,
+        "TRAVELWAY_NAME": "370",
+        "DESIGNATION": "MO",
+        "DIRECTION": "E",
+        "OFFSET": null,
+        "ROUTE": "MO 370 E",
+        "COUNTY_NAME": "ST. LOUIS",
+        "DISTRICT_NO": 5,
+        "DISTRICT_ABBR": "SL",
+        "BEGIN_LOG": 12.6120005,
+        "END_LOG": 12.632,
+        "PRIMARY_IND": "Y",
+        "ENTIRE_IND": "Y",
+        "ORPHANS_IND": null,
+        "OPPOSING_DATA_ID": null,
+        "STATUS_CODE": "ACTIVE",
+        "STATUS_DATE": 1798071425000,
+        "START_DATE": 1798064040000,
+        "END_DATE": null,
+        "ESTIMATED_HOUR_DURATION": 3,
+        "RIVER_NAME": null,
+        "DEPTH": 0,
+        "TYPE_CODE": "OTHER",
+        "LEVEL_OF_IMPACT_CODE": "POSSIBLE DELAYS",
+        "EXT_COMMENT": "STALLED VEHICLE MO 370 EB AT I-270 WB BE PREPARED TO STOP EST. CLEARANCE TIME: 7:14 PM (-90406947,38770089)",
+        "ATMS_ID": 908333,
+        "ATMS_SOURCE": "29002",
+        "LAST_CHANGED_USER": "KIMBRS2",
+        "LAST_CHANGED_DATE": 1798071425000,
+        "LOC_LAST_CHANGED_USER": "KIMBRS2",
+        "LOC_LAST_CHANGED_DATE": 1798071425000,
+        "BEGIN_DESCRIPTION": ".014 mile(s) after RP MO370E TO MISSOURI BOTTOM RD E",
+        "END_DESCRIPTION": ".034 mile(s) after RP MO370E TO MISSOURI BOTTOM RD E",
+        "OBJECT_ID": 271426427,
+        "layerId": 32,
+        "layerName": "Incident Medium Line",
+        "severity": "medium"
       }
     },
     {
@@ -2987,7 +3083,7 @@
     },
     {
       "type": "Feature",
-      "id": 19,
+      "id": 9,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -3098,7 +3194,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "07/21/2026",
         "OPPOSING_TI_WZ_ID": 555038,
-        "ESRI_OID": 19,
+        "ESRI_OID": 9,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -3106,7 +3202,7 @@
     },
     {
       "type": "Feature",
-      "id": 20,
+      "id": 10,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -3237,7 +3333,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "07/21/2026",
         "OPPOSING_TI_WZ_ID": 555037,
-        "ESRI_OID": 20,
+        "ESRI_OID": 10,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -3245,7 +3341,7 @@
     },
     {
       "type": "Feature",
-      "id": 24,
+      "id": 14,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -3316,7 +3412,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "12/22/2026",
         "OPPOSING_TI_WZ_ID": 562023,
-        "ESRI_OID": 24,
+        "ESRI_OID": 14,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -3324,7 +3420,7 @@
     },
     {
       "type": "Feature",
-      "id": 25,
+      "id": 15,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -3387,7 +3483,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "11/20/2026",
         "OPPOSING_TI_WZ_ID": 561094,
-        "ESRI_OID": 25,
+        "ESRI_OID": 15,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -3395,7 +3491,7 @@
     },
     {
       "type": "Feature",
-      "id": 26,
+      "id": 16,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -3470,7 +3566,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "07/29/2026",
         "OPPOSING_TI_WZ_ID": 551686,
-        "ESRI_OID": 26,
+        "ESRI_OID": 16,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -3478,7 +3574,7 @@
     },
     {
       "type": "Feature",
-      "id": 27,
+      "id": 17,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -3809,7 +3905,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "03/18/2026",
         "OPPOSING_TI_WZ_ID": 547883,
-        "ESRI_OID": 27,
+        "ESRI_OID": 17,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -3817,7 +3913,7 @@
     },
     {
       "type": "Feature",
-      "id": 30,
+      "id": 20,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -3908,7 +4004,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "03/18/2026",
         "OPPOSING_TI_WZ_ID": 547884,
-        "ESRI_OID": 30,
+        "ESRI_OID": 20,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -3916,7 +4012,7 @@
     },
     {
       "type": "Feature",
-      "id": 40,
+      "id": 32,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -4039,7 +4135,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "12/18/2026",
         "OPPOSING_TI_WZ_ID": 547275,
-        "ESRI_OID": 40,
+        "ESRI_OID": 32,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -4047,7 +4143,7 @@
     },
     {
       "type": "Feature",
-      "id": 41,
+      "id": 33,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -4230,7 +4326,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "12/09/2026",
         "OPPOSING_TI_WZ_ID": 551699,
-        "ESRI_OID": 41,
+        "ESRI_OID": 33,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -4238,7 +4334,7 @@
     },
     {
       "type": "Feature",
-      "id": 43,
+      "id": 35,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -4693,7 +4789,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "09/04/2026",
         "OPPOSING_TI_WZ_ID": 539271,
-        "ESRI_OID": 43,
+        "ESRI_OID": 35,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -4701,7 +4797,7 @@
     },
     {
       "type": "Feature",
-      "id": 46,
+      "id": 38,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -4876,7 +4972,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "12/22/2026",
         "OPPOSING_TI_WZ_ID": 549222,
-        "ESRI_OID": 46,
+        "ESRI_OID": 38,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -4884,7 +4980,7 @@
     },
     {
       "type": "Feature",
-      "id": 56,
+      "id": 48,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -5115,7 +5211,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "12/09/2026",
         "OPPOSING_TI_WZ_ID": 558952,
-        "ESRI_OID": 56,
+        "ESRI_OID": 48,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -5123,7 +5219,7 @@
     },
     {
       "type": "Feature",
-      "id": 84,
+      "id": 81,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -5198,7 +5294,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "09/17/2026",
         "OPPOSING_TI_WZ_ID": 558199,
-        "ESRI_OID": 84,
+        "ESRI_OID": 81,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -5206,7 +5302,7 @@
     },
     {
       "type": "Feature",
-      "id": 85,
+      "id": 84,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -5285,7 +5381,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "09/17/2026",
         "OPPOSING_TI_WZ_ID": 558198,
-        "ESRI_OID": 85,
+        "ESRI_OID": 84,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
@@ -5293,7 +5389,7 @@
     },
     {
       "type": "Feature",
-      "id": 90,
+      "id": 89,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -5368,7 +5464,7 @@
         "DEACTIVATION_DATE": null,
         "LAST_CHANGED_DATE": "11/17/2026",
         "OPPOSING_TI_WZ_ID": 550719,
-        "ESRI_OID": 90,
+        "ESRI_OID": 89,
         "layerId": 34,
         "layerName": "Work Zone Medium Line",
         "severity": "medium"
