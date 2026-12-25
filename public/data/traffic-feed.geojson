@@ -1,11 +1,121 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "updatedAt": "2026-12-25T14:39:33.238Z",
+    "updatedAt": "2026-12-25T20:11:06.359Z",
     "source": "MoDOT TravelerInformation ArcGIS REST",
-    "featureCount": 50
+    "featureCount": 54
   },
   "features": [
+    {
+      "type": "Feature",
+      "id": 271448951,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.63033185799998,
+          38.54691995300004
+        ]
+      },
+      "properties": {
+        "ESTIMATED_HOUR_DURATION": 96,
+        "LAST_CHANGED_USER": "kimbrs2",
+        "COUNTY_NAME": "ST. LOUIS",
+        "DISTRICT_NO": 5,
+        "TRAVELWAY_ID": 6130,
+        "DESIGNATION": "MO",
+        "TRAVELWAY_NAME": "109",
+        "DIRECTION": "S",
+        "DATA_ID": 1048546,
+        "STATIC_DTL_ID": 332778,
+        "TRANSACTION_ID": 69804048,
+        "ACTIVATION_DATE": 1798226247000,
+        "DEACTIVATION_DATE": null,
+        "OFFSET": null,
+        "ROUTE": "MO 109 S",
+        "DISTRICT_ABBR": "SL",
+        "BEGIN_LOG": 7.94000006,
+        "END_LOG": 8.00800037,
+        "PRIMARY_IND": "Y",
+        "ENTIRE_IND": "Y",
+        "ORPHANS_IND": null,
+        "OPPOSING_DATA_ID": 1048545,
+        "STATUS_CODE": "ACTIVE",
+        "STATUS_DATE": 1798226247000,
+        "START_DATE": 1798226220000,
+        "END_DATE": null,
+        "RIVER_NAME": null,
+        "DEPTH": null,
+        "TYPE_CODE": "SIGNAL ISSUE",
+        "LEVEL_OF_IMPACT_CODE": "EXPECT DELAYS",
+        "EXT_COMMENT": "SIGNAL ON FLASH. MO 109 AT OLD STATE. BE PREPARED TO STOP.",
+        "ATMS_ID": null,
+        "ATMS_SOURCE": null,
+        "LAST_CHANGED_DATE": 1798226247000,
+        "LOC_LAST_CHANGED_USER": "kimbrs2",
+        "LOC_LAST_CHANGED_DATE": 1798226247000,
+        "BEGIN_DESCRIPTION": ".031 mile(s) before CST OLD STATE RD S",
+        "END_DESCRIPTION": ".037 mile(s) after CST OLD STATE RD S",
+        "OBJECT_ID": 271448951,
+        "layerId": 24,
+        "layerName": "Incident High Point",
+        "severity": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 271448949,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.63033185899997,
+          38.54691995300004
+        ]
+      },
+      "properties": {
+        "ESTIMATED_HOUR_DURATION": 96,
+        "LAST_CHANGED_USER": "kimbrs2",
+        "COUNTY_NAME": "ST. LOUIS",
+        "DISTRICT_NO": 5,
+        "TRAVELWAY_ID": 6129,
+        "DESIGNATION": "MO",
+        "TRAVELWAY_NAME": "109",
+        "DIRECTION": "N",
+        "DATA_ID": 1048545,
+        "STATIC_DTL_ID": 332777,
+        "TRANSACTION_ID": 69804048,
+        "ACTIVATION_DATE": 1798226246000,
+        "DEACTIVATION_DATE": null,
+        "OFFSET": null,
+        "ROUTE": "MO 109 N",
+        "DISTRICT_ABBR": "SL",
+        "BEGIN_LOG": 5.14799976,
+        "END_LOG": 5.21600008,
+        "PRIMARY_IND": "Y",
+        "ENTIRE_IND": "Y",
+        "ORPHANS_IND": null,
+        "OPPOSING_DATA_ID": 1048546,
+        "STATUS_CODE": "ACTIVE",
+        "STATUS_DATE": 1798226246000,
+        "START_DATE": 1798226220000,
+        "END_DATE": null,
+        "RIVER_NAME": null,
+        "DEPTH": null,
+        "TYPE_CODE": "SIGNAL ISSUE",
+        "LEVEL_OF_IMPACT_CODE": "EXPECT DELAYS",
+        "EXT_COMMENT": "SIGNAL ON FLASH. MO 109 AT OLD STATE. BE PREPARED TO STOP.",
+        "ATMS_ID": null,
+        "ATMS_SOURCE": null,
+        "LAST_CHANGED_DATE": 1798226246000,
+        "LOC_LAST_CHANGED_USER": "kimbrs2",
+        "LOC_LAST_CHANGED_DATE": 1798226246000,
+        "BEGIN_DESCRIPTION": ".037 mile(s) before CST OLD STATE RD S",
+        "END_DESCRIPTION": ".031 mile(s) after CST OLD STATE RD S",
+        "OBJECT_ID": 271448949,
+        "layerId": 24,
+        "layerName": "Incident High Point",
+        "severity": "high"
+      }
+    },
     {
       "type": "Feature",
       "id": 269803287,
@@ -1571,6 +1681,136 @@
         "layerId": 27,
         "layerName": "Work Zone Medium Point",
         "severity": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 271448951,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -90.63069350199999,
+            38.54732332700007
+          ],
+          [
+            -90.63035515599995,
+            38.546959521000076
+          ],
+          [
+            -90.63006781999997,
+            38.546471516000054
+          ]
+        ]
+      },
+      "properties": {
+        "DATA_ID": 1048546,
+        "STATIC_DTL_ID": 332778,
+        "TRANSACTION_ID": 69804048,
+        "ACTIVATION_DATE": 1798226247000,
+        "DEACTIVATION_DATE": null,
+        "TRAVELWAY_ID": 6130,
+        "TRAVELWAY_NAME": "109",
+        "DESIGNATION": "MO",
+        "DIRECTION": "S",
+        "OFFSET": null,
+        "ROUTE": "MO 109 S",
+        "COUNTY_NAME": "ST. LOUIS",
+        "DISTRICT_NO": 5,
+        "DISTRICT_ABBR": "SL",
+        "BEGIN_LOG": 7.94000006,
+        "END_LOG": 8.00800037,
+        "PRIMARY_IND": "Y",
+        "ENTIRE_IND": "Y",
+        "ORPHANS_IND": null,
+        "OPPOSING_DATA_ID": 1048545,
+        "STATUS_CODE": "ACTIVE",
+        "STATUS_DATE": 1798226247000,
+        "START_DATE": 1798226220000,
+        "END_DATE": null,
+        "ESTIMATED_HOUR_DURATION": 96,
+        "RIVER_NAME": null,
+        "DEPTH": null,
+        "TYPE_CODE": "SIGNAL ISSUE",
+        "LEVEL_OF_IMPACT_CODE": "EXPECT DELAYS",
+        "EXT_COMMENT": "SIGNAL ON FLASH. MO 109 AT OLD STATE. BE PREPARED TO STOP.",
+        "ATMS_ID": null,
+        "ATMS_SOURCE": null,
+        "LAST_CHANGED_USER": "kimbrs2",
+        "LAST_CHANGED_DATE": 1798226247000,
+        "LOC_LAST_CHANGED_USER": "kimbrs2",
+        "LOC_LAST_CHANGED_DATE": 1798226247000,
+        "BEGIN_DESCRIPTION": ".031 mile(s) before CST OLD STATE RD S",
+        "END_DESCRIPTION": ".037 mile(s) after CST OLD STATE RD S",
+        "OBJECT_ID": 271448951,
+        "layerId": 31,
+        "layerName": "Incident High Line",
+        "severity": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 271448949,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -90.63006781999997,
+            38.546471515000064
+          ],
+          [
+            -90.63035515599995,
+            38.546959521000076
+          ],
+          [
+            -90.63069350199999,
+            38.54732332800006
+          ]
+        ]
+      },
+      "properties": {
+        "DATA_ID": 1048545,
+        "STATIC_DTL_ID": 332777,
+        "TRANSACTION_ID": 69804048,
+        "ACTIVATION_DATE": 1798226246000,
+        "DEACTIVATION_DATE": null,
+        "TRAVELWAY_ID": 6129,
+        "TRAVELWAY_NAME": "109",
+        "DESIGNATION": "MO",
+        "DIRECTION": "N",
+        "OFFSET": null,
+        "ROUTE": "MO 109 N",
+        "COUNTY_NAME": "ST. LOUIS",
+        "DISTRICT_NO": 5,
+        "DISTRICT_ABBR": "SL",
+        "BEGIN_LOG": 5.14799976,
+        "END_LOG": 5.21600008,
+        "PRIMARY_IND": "Y",
+        "ENTIRE_IND": "Y",
+        "ORPHANS_IND": null,
+        "OPPOSING_DATA_ID": 1048546,
+        "STATUS_CODE": "ACTIVE",
+        "STATUS_DATE": 1798226246000,
+        "START_DATE": 1798226220000,
+        "END_DATE": null,
+        "ESTIMATED_HOUR_DURATION": 96,
+        "RIVER_NAME": null,
+        "DEPTH": null,
+        "TYPE_CODE": "SIGNAL ISSUE",
+        "LEVEL_OF_IMPACT_CODE": "EXPECT DELAYS",
+        "EXT_COMMENT": "SIGNAL ON FLASH. MO 109 AT OLD STATE. BE PREPARED TO STOP.",
+        "ATMS_ID": null,
+        "ATMS_SOURCE": null,
+        "LAST_CHANGED_USER": "kimbrs2",
+        "LAST_CHANGED_DATE": 1798226246000,
+        "LOC_LAST_CHANGED_USER": "kimbrs2",
+        "LOC_LAST_CHANGED_DATE": 1798226246000,
+        "BEGIN_DESCRIPTION": ".037 mile(s) before CST OLD STATE RD S",
+        "END_DESCRIPTION": ".031 mile(s) after CST OLD STATE RD S",
+        "OBJECT_ID": 271448949,
+        "layerId": 31,
+        "layerName": "Incident High Line",
+        "severity": "high"
       }
     },
     {
